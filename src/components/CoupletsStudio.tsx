@@ -120,6 +120,7 @@ export function CoupletsStudio({ lang }: Props) {
             <button
               onClick={() => {
                 setHideTranslation((v) => !v)
+                setSelectedWordKey(null)
                 setRevealedCouplets({})
               }}
               className="inline-flex items-center gap-1.5 rounded-lg border border-amber-300 bg-white px-3 py-1.5 text-xs font-semibold text-amber-900 hover:bg-amber-100"
@@ -140,7 +141,9 @@ export function CoupletsStudio({ lang }: Props) {
                   Couplet {c.num}
                   {c.origPage ? <span className="ml-1 font-normal text-emerald-700">· p.{c.origPage}</span> : null}
                 </span>
-                <span className="text-[11px] text-stone-400">Tap any word chip for meaning</span>
+                {hideTranslation && (
+                  <span className="text-[11px] text-stone-400">Tap any word chip for meaning</span>
+                )}
               </div>
 
               {/* Verses */}
@@ -152,21 +155,13 @@ export function CoupletsStudio({ lang }: Props) {
                 ))}
               </div>
 
-              {/* Word-by-word interactive chips */}
+              {/* Word-by-word chips (interactive only in Self-Test mode) */}
               <div className="mt-3 flex flex-wrap gap-2" dir="rtl">
                 {c.words.map((w, wi) => {
                   const key = `${c.id}-${wi}`
                   const isOpen = selectedWordKey === key || !hideTranslation
-                  return (
-                    <button
-                      key={key}
-                      onClick={() => setSelectedWordKey(selectedWordKey === key ? null : key)}
-                      className={`rounded-xl border px-3 py-2 text-right transition ${
-                        selectedWordKey === key
-                          ? 'border-emerald-500 bg-emerald-50 shadow-xs'
-                          : 'border-stone-200 bg-white hover:border-emerald-300'
-                      }`}
-                    >
+                  const content = (
+                    <>
                       <div className="font-fa text-sm font-bold text-stone-900">{w.fa}</div>
                       {isOpen ? (
                         <div className="mt-1 space-y-0.5" dir="ltr">
@@ -176,7 +171,28 @@ export function CoupletsStudio({ lang }: Props) {
                       ) : (
                         <div className="mt-1 text-[10px] text-stone-400" dir="ltr">Tap to reveal</div>
                       )}
+                    </>
+                  )
+                  return hideTranslation ? (
+                    <button
+                      key={key}
+                      type="button"
+                      onClick={() => setSelectedWordKey(selectedWordKey === key ? null : key)}
+                      className={`rounded-xl border px-3 py-2 text-right transition ${
+                        selectedWordKey === key
+                          ? 'border-emerald-500 bg-emerald-50 shadow-xs'
+                          : 'border-stone-200 bg-white hover:border-emerald-300'
+                      }`}
+                    >
+                      {content}
                     </button>
+                  ) : (
+                    <div
+                      key={key}
+                      className="rounded-xl border border-stone-200 bg-white px-3 py-2 text-right"
+                    >
+                      {content}
+                    </div>
                   )
                 })}
               </div>

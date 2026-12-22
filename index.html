@@ -16,9 +16,7 @@
     <script>
       (function () {
         try {
-          var saved = localStorage.getItem('farsi-study-theme-v1');
-          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-          if (saved === 'dark' || (!saved && prefersDark)) {
+          if (localStorage.getItem('farsi-study-theme-v1') === 'dark') {
             document.documentElement.classList.add('dark');
           }
         } catch (e) {}

@@ -88,7 +88,7 @@ export function Dashboard({ lang, progress, onNavigate, onResetProgress }: Props
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="font-fa text-lg text-emerald-200 sm:text-xl">
-              آمادگی برای امتحانِ فارسی
+              همراهِ مطالعهٔ فارسی
             </p>
             <h2 className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
               Farsi Study Companion

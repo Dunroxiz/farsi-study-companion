@@ -17,6 +17,7 @@ export function CoupletsStudio({ lang }: Props) {
   const [mode, setMode] = useState<'study' | 'quiz'>('study')
   const [hideTranslation, setHideTranslation] = useState(false)
   const [selectedWordKey, setSelectedWordKey] = useState<string | null>(null)
+  const [revealedCouplets, setRevealedCouplets] = useState<Record<string, boolean>>({})
   const [quizSeed, setQuizSeed] = useState(0)
   const [quizIndex, setQuizIndex] = useState(0)
   const [quizScore, setQuizScore] = useState(0)
@@ -92,6 +93,7 @@ export function CoupletsStudio({ lang }: Props) {
             onClick={() => {
               setPageIdx(idx)
               setSelectedWordKey(null)
+              setRevealedCouplets({})
               setQuizIndex(0)
               setQuizScore(0)
               setPicked(null)
@@ -116,7 +118,10 @@ export function CoupletsStudio({ lang }: Props) {
           </div>
           {mode === 'study' && (
             <button
-              onClick={() => setHideTranslation((v) => !v)}
+              onClick={() => {
+                setHideTranslation((v) => !v)
+                setRevealedCouplets({})
+              }}
               className="inline-flex items-center gap-1.5 rounded-lg border border-amber-300 bg-white px-3 py-1.5 text-xs font-semibold text-amber-900 hover:bg-amber-100"
             >
               {hideTranslation ? <Eye className="h-3.5 w-3.5" /> : <EyeOff className="h-3.5 w-3.5" />}
@@ -177,8 +182,27 @@ export function CoupletsStudio({ lang }: Props) {
               </div>
 
               {/* Idiomatic Meaning */}
-              {!hideTranslation && (
-                <div className="mt-4 space-y-2 border-t border-stone-100 pt-3">
+              {hideTranslation && (
+                <div className="mt-4 border-t border-stone-100 pt-3">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setRevealedCouplets((prev) => ({ ...prev, [c.id]: !prev[c.id] }))
+                    }
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-800 transition hover:bg-emerald-100"
+                  >
+                    {revealedCouplets[c.id] ? (
+                      <EyeOff className="h-3.5 w-3.5" />
+                    ) : (
+                      <Eye className="h-3.5 w-3.5" />
+                    )}
+                    {revealedCouplets[c.id] ? 'Hide Meaning' : 'Show Meaning'}
+                  </button>
+                </div>
+              )}
+
+              {(!hideTranslation || revealedCouplets[c.id]) && (
+                <div className={`animate-fade-in space-y-2 ${hideTranslation ? 'mt-3' : 'mt-4 border-t border-stone-100 pt-3'}`}>
                   {showEn && (
                     <p className="text-sm text-stone-700">
                       <span className="font-semibold text-emerald-900">Meaning: </span>

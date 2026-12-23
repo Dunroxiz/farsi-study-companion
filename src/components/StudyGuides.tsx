@@ -19,11 +19,164 @@ import type { LangMode, ProgressState } from '../types'
 
 const FA_RUN_RE = /([\u0600-\u06FF\u200C]+(?:[\s،؛؟≠]+[\u0600-\u06FF\u200C]+)*)/g
 
-function renderWithFarsiFont(text: string) {
+function renderWithFarsiFont(text: string, highlight = false) {
   const parts = text.split(FA_RUN_RE)
   return parts.map((part, i) =>
     i % 2 === 1 ? (
-      <span key={i} className="font-fa text-[1.04em] font-medium">
+      <span
+        key={i}
+        className={`font-fa text-[1.04em] ${
+          highlight ? 'font-bold text-amber-700 dark:text-amber-400' : 'font-medium'
+        }`}
+      >
+        {part}
+      </span>
+    ) : (
+      part
+    )
+  )
+}
+
+interface TableColHighlight {
+  words?: string[]
+  suffixes?: string[]
+}
+
+const TABLE_CELL_HIGHLIGHTS: Record<string, Record<number, Record<number, TableColHighlight>>> = {
+  'cc1-l1': {
+    0: {
+      0: { words: ['مَن', 'تو', 'او', 'ما', 'شُما', 'آنها'] },
+      1: { words: ['هَستَم', 'هَستی', 'اَست', 'هَست', 'هَستیم', 'هَستید', 'هَستَند'] },
+      2: { words: ['نیستَم', 'نیستی', 'نیست', 'نیستیم', 'نیستید', 'نیستَند'] },
+    },
+  },
+  'cc1-l2': {
+    0: {
+      1: { words: ['این', 'آن', 'اَست'] },
+      2: { words: ['اینها', 'آنها', 'هَستَند'] },
+    },
+  },
+  'cc1-l3': {
+    0: {
+      0: { words: ['مَن', 'تو', 'او', 'ما', 'شُما', 'آنها'] },
+      1: { suffixes: ['ِمان', 'ِتان', 'ِشان', 'َم', 'َت', 'َش'] },
+    },
+  },
+  'cc1-l4': {
+    0: {
+      0: { words: ['رویِ', 'زیرِ', 'جِلویِ', 'پُشتِ', 'کِنارِ', 'دَر', 'داخِلِ', 'بَینِ'] },
+    },
+  },
+  'cc1-l5': {
+    0: {
+      0: { words: ['اَوَّل', 'دُوُّم', 'سُوُّم', 'چَهارُم', 'پَنجُم', 'شِشُم', 'هَفتُم'] },
+      1: { words: ['شَنبه', 'یَک‌شَنبه', 'دوشَنبه', 'سه‌شَنبه', 'چَهارشَنبه', 'پَنج‌شَنبه', 'جُمعه', 'آدینه'] },
+    },
+    1: {
+      0: { words: ['اَوَّل', 'دُوُّم', 'سُوُّم', 'چَهارُم'] },
+      1: { words: ['بَهار', 'تابِستان', 'پاییز', 'زِمِستان'] },
+    },
+  },
+  'cc1-l6': {
+    0: {
+      0: {
+        words: [
+          'چه کَسی',
+          'چه وَقت',
+          'چه چیزی',
+          'چه رَنگی',
+          'چَندُم',
+          'چَند',
+          'چِقَدر',
+          'کُجا',
+          'چِرا',
+          'چِطور',
+          'چِگونه',
+          'کی',
+          'چه',
+          'چی',
+        ],
+      },
+      2: {
+        words: ['چه کَسی', 'چه رَنگی', 'چَند', 'چِقَدر', 'کُجاست', 'چیست', 'چِطور', 'کی'],
+      },
+    },
+  },
+  'cc2-l7': {
+    0: {
+      0: { words: ['مَن', 'تو', 'او', 'ما', 'شُما', 'آنها'] },
+      1: { words: ['دارَم', 'داری', 'دارَد', 'داریم', 'دارید', 'دارَند'] },
+      2: { words: ['نَدارَم', 'نَداری', 'نَدارَد', 'نَداریم', 'نَدارید', 'نَدارَند'] },
+    },
+  },
+}
+
+function highlightSuffixes(text: string, suffixes?: string[]) {
+  if (!suffixes || suffixes.length === 0) return text
+  const sorted = [...suffixes].sort((a, b) => b.length - a.length).map(escapeRegExp)
+  const re = new RegExp(`(${sorted.join('|')})(?![\\u0600-\\u06FF\\u200C])`, 'g')
+  const parts = text.split(re)
+  return parts.map((part, i) =>
+    i % 2 === 1 ? (
+      <span key={i} className="font-bold text-amber-700 dark:text-amber-400">
+        {part}
+      </span>
+    ) : (
+      part
+    )
+  )
+}
+
+function renderTableCell(text: string, colRule?: TableColHighlight) {
+  if (!colRule) return text
+  if (colRule.suffixes && colRule.suffixes.length > 0) {
+    return highlightSuffixes(text, colRule.suffixes)
+  }
+  return highlightGrammarWords(text, colRule.words)
+}
+
+const LESSON_READING_HIGHLIGHTS: Record<string, string[]> = {
+  'cc1-l1': ['مَن', 'هَستَم', 'اَست', 'او', 'هَستیم', 'ما'],
+  'cc1-l3': [
+    'قَدبُلَند',
+    'چاق',
+    'اَمّا',
+    'لاغَر',
+    'قَهوه‌ای',
+    'چِشم‌هایشان',
+    'آبی',
+    'بُزُرگ',
+    'وَلی',
+    'پَنجَره‌اَش',
+    'کوچَک',
+  ],
+  'cc1-l4': ['داخِلِ', 'رویِ', 'کِتاب‌ها', 'دَر', 'کِنارِ', 'میزها', 'جِلویِ', 'صَندَلی‌ها', 'تابلوها', 'پُشتِ'],
+  'cc1-l5': ['شَنبه', 'اَوَّلِ', 'اَوَّل', 'دُوُّم', 'سُوُّم', 'چَهارُم', 'پَنجُم', 'یَک‌شَنبه'],
+  'cc2-l7': ['دارَم', 'نَدارَد', 'دارَد', 'بَرادَرِ', 'بَرادَرَم'],
+}
+
+const LESSON_BULLET_HIGHLIGHTS: Record<string, string[]> = {
+  'cc1-l1': ['آیا', 'تو', 'هَستی', 'ژاپنی', 'آلمانی', 'چینی', 'عراقی', 'تاجیک', 'افغان'],
+  'cc1-l4': ['کِتاب‌ها', 'تابلوها', 'صَندَلی‌ها'],
+  'cc1-l5': ['و رُبع', 'و نیم', 'یَک رُبع', 'به'],
+  'fq-grammar': ['آمَدَم', 'رَفتی', 'خوردیم', 'نوشیدَند', 'نِشَستید', 'اِستادَم', 'آمَدی', 'شُدی', 'شُدید', 'شُدیم', 'شُدَم', 'شُد', 'ای', 'اَم', 'اَند'],
+}
+
+function escapeRegExp(s: string) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+}
+
+function highlightGrammarWords(text: string, terms?: string[]) {
+  if (!terms || terms.length === 0) return text
+  const sorted = [...terms].sort((a, b) => b.length - a.length).map(escapeRegExp)
+  const re = new RegExp(
+    `(?<![\\u0600-\\u06FF\\u200C])(${sorted.join('|')})(?![\\u0600-\\u06FF\\u200C])`,
+    'g'
+  )
+  const parts = text.split(re)
+  return parts.map((part, i) =>
+    i % 2 === 1 ? (
+      <span key={i} className="font-bold text-amber-700 dark:text-amber-400">
         {part}
       </span>
     ) : (
@@ -509,7 +662,10 @@ export function StudyGuides({
                 Lesson Reading Passage (بِخوانید)
               </div>
               <p className="font-fa text-lg leading-loose text-stone-900">
-                {activeLesson.readingText.fa}
+                {highlightGrammarWords(
+                  activeLesson.readingText.fa,
+                  LESSON_READING_HIGHLIGHTS[activeLesson.id]
+                )}
               </p>
               {showEn && (
                 <p className="mt-3 border-t border-amber-200/70 pt-3 text-sm text-stone-700">
@@ -540,7 +696,7 @@ export function StudyGuides({
             >
               <h4 className="text-base font-bold text-stone-900">{g.titleEn}</h4>
               {showUr && <p className="font-ur-tight text-sm font-semibold text-emerald-800">{g.titleUr}</p>}
-              {showEn && <p className="mt-1.5 text-sm text-stone-600">{g.explanationEn}</p>}
+              {showEn && <p className="mt-1.5 text-sm text-stone-600">{renderWithFarsiFont(g.explanationEn, true)}</p>}
               {showUr && <p className="font-ur mt-1 text-sm text-stone-600">{g.explanationUr}</p>}
 
               {g.tableHeaders && g.rows && (
@@ -566,16 +722,19 @@ export function StudyGuides({
                     <tbody>
                       {g.rows.map((r, ri) => (
                         <tr key={ri} className="border-b border-stone-100 last:border-0">
-                          {r.cells.map((cell, ci) => (
-                            <td
-                              key={ci}
-                              className={`px-3 py-2 text-stone-800 ${
-                                /[\u0600-\u06FF]/.test(cell) ? 'font-fa text-base' : 'text-xs sm:text-sm'
-                              }`}
-                            >
-                              {cell}
-                            </td>
-                          ))}
+                          {r.cells.map((cell, ci) => {
+                            const colRule = TABLE_CELL_HIGHLIGHTS[activeLesson.id]?.[idx]?.[ci]
+                            return (
+                              <td
+                                key={ci}
+                                className={`px-3 py-2 text-stone-800 ${
+                                  /[\u0600-\u06FF]/.test(cell) ? 'font-fa text-base' : 'text-xs sm:text-sm'
+                                }`}
+                              >
+                                {renderTableCell(cell, colRule)}
+                              </td>
+                            )
+                          })}
                         </tr>
                       ))}
                     </tbody>
@@ -587,7 +746,9 @@ export function StudyGuides({
                 <ul className="mt-3 space-y-2">
                   {g.bullets.map((b, bi) => (
                     <li key={bi} className="rounded-xl bg-stone-50 p-3">
-                      <p className="font-fa text-base font-medium text-stone-900">{b.fa}</p>
+                      <p className="font-fa text-base font-medium text-stone-900">
+                        {highlightGrammarWords(b.fa, LESSON_BULLET_HIGHLIGHTS[activeLesson.id])}
+                      </p>
                       {showEn && <p className="mt-1 text-xs text-stone-600">{b.en}</p>}
                       {showUr && <p className="font-ur-tight mt-0.5 text-xs text-stone-700">{b.ur}</p>}
                     </li>

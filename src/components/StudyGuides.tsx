@@ -14,6 +14,7 @@ import {
 import { LESSONS } from '../data/lessons'
 import { ALL_LESSON_EXERCISES } from '../data/lessonExercises'
 import { LessonExercisesPanel } from './LessonExercisesPanel'
+import { normalizeSearchText } from '../utils/text'
 import type { LangMode, ProgressState } from '../types'
 
 const FA_RUN_RE = /([\u0600-\u06FF\u200C]+(?:[\s،؛؟≠]+[\u0600-\u06FF\u200C]+)*)/g
@@ -85,18 +86,18 @@ export function StudyGuides({
   )
 
   const filteredGrammarRules = useMemo(() => {
-    const q = grammarQuery.trim().toLowerCase()
+    const q = normalizeSearchText(grammarQuery)
     if (!q) return allGrammarRules
     return allGrammarRules.filter(
       (item) =>
-        item.rule.titleEn.toLowerCase().includes(q) ||
-        item.rule.titleUr.toLowerCase().includes(q) ||
-        item.rule.explanationEn.toLowerCase().includes(q) ||
-        item.rule.explanationUr.toLowerCase().includes(q) ||
-        item.lessonTitleEn.toLowerCase().includes(q) ||
-        item.lessonTitleFa.toLowerCase().includes(q) ||
-        item.bookLabelEn.toLowerCase().includes(q) ||
-        item.lessonNumber.toLowerCase().includes(q)
+        normalizeSearchText(item.rule.titleEn).includes(q) ||
+        normalizeSearchText(item.rule.titleUr).includes(q) ||
+        normalizeSearchText(item.rule.explanationEn).includes(q) ||
+        normalizeSearchText(item.rule.explanationUr).includes(q) ||
+        normalizeSearchText(item.lessonTitleEn).includes(q) ||
+        normalizeSearchText(item.lessonTitleFa).includes(q) ||
+        normalizeSearchText(item.bookLabelEn).includes(q) ||
+        normalizeSearchText(item.lessonNumber).includes(q)
     )
   }, [allGrammarRules, grammarQuery])
 

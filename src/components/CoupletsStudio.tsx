@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
-import { Eye, EyeOff, HelpCircle, BookOpen, RefreshCw } from 'lucide-react'
+import { Eye, EyeOff, HelpCircle, BookOpen, RefreshCw, Search } from 'lucide-react'
 import coupletsData from '../data/couplets.json'
+import { normalizeSearchText } from '../utils/text'
 import type { CoupletPage, LangMode } from '../types'
 
 interface Props {
@@ -15,6 +16,7 @@ export function CoupletsStudio({ lang }: Props) {
 
   const [pageIdx, setPageIdx] = useState(0)
   const [mode, setMode] = useState<'study' | 'quiz'>('study')
+  const [searchQuery, setSearchQuery] = useState('')
   const [hideTranslation, setHideTranslation] = useState(false)
   const [selectedWordKey, setSelectedWordKey] = useState<string | null>(null)
   const [revealedCouplets, setRevealedCouplets] = useState<Record<string, boolean>>({})
@@ -24,6 +26,39 @@ export function CoupletsStudio({ lang }: Props) {
   const [picked, setPicked] = useState<string | null>(null)
 
   const page = PAGES[pageIdx]
+  const normalizedQuery = normalizeSearchText(searchQuery)
+  const isSearching = normalizedQuery.length > 0
+
+  const displayCouplets = useMemo(() => {
+    if (!normalizedQuery) {
+      return page.couplets.map((c) => ({
+        couplet: c,
+        pageLabel: page.shortLabel || `Poem ${page.pageNum}`,
+      }))
+    }
+    const matches: { couplet: (typeof PAGES)[number]['couplets'][number]; pageLabel: string }[] = []
+    for (const p of PAGES) {
+      const pLabel = p.shortLabel || `Poem ${p.pageNum}`
+      for (const c of p.couplets) {
+        const hit =
+          c.lines.some((line) => normalizeSearchText(line).includes(normalizedQuery)) ||
+          normalizeSearchText(c.idiomaticEn).includes(normalizedQuery) ||
+          normalizeSearchText(c.idiomaticUr).includes(normalizedQuery) ||
+          c.words.some(
+            (w) =>
+              normalizeSearchText(w.fa).includes(normalizedQuery) ||
+              normalizeSearchText(w.en).includes(normalizedQuery) ||
+              normalizeSearchText(w.ur).includes(normalizedQuery)
+          ) ||
+          normalizeSearchText(p.titleEn).includes(normalizedQuery) ||
+          normalizeSearchText(p.titleUr).includes(normalizedQuery) ||
+          normalizeSearchText(pLabel).includes(normalizedQuery) ||
+          `couplet ${c.num}`.includes(normalizedQuery)
+        if (hit) matches.push({ couplet: c, pageLabel: pLabel })
+      }
+    }
+    return matches
+  }, [page, normalizedQuery])
 
   const allWords = useMemo(() => {
     return page.couplets.flatMap((c) =>
@@ -92,6 +127,7 @@ export function CoupletsStudio({ lang }: Props) {
             key={p.id}
             onClick={() => {
               setPageIdx(idx)
+              setSearchQuery('')
               setSelectedWordKey(null)
               setRevealedCouplets({})
               setQuizIndex(0)
@@ -109,12 +145,25 @@ export function CoupletsStudio({ lang }: Props) {
         ))}
       </div>
 
-      {/* Page Heading */}
+      {/* Page Heading & Search */}
       <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
-            {showEn && <h3 className="text-base font-bold text-stone-900">{page.titleEn}</h3>}
-            {showUr && <p className="font-ur-tight text-sm font-semibold text-amber-900">{page.titleUr}</p>}
+            {showEn && (
+              <h3 className="text-base font-bold text-stone-900">
+                {isSearching
+                  ? `Search Results (${displayCouplets.length})`
+                  : page.titleEn}
+              </h3>
+            )}
+            {showUr && !isSearching && (
+              <p className="font-ur-tight text-sm font-semibold text-amber-900">{page.titleUr}</p>
+            )}
+            {isSearching && (
+              <p className="text-xs text-amber-900">
+                Showing matching couplets across all poems for “{searchQuery.trim()}”
+              </p>
+            )}
           </div>
           {mode === 'study' && (
             <button
@@ -130,16 +179,45 @@ export function CoupletsStudio({ lang }: Props) {
             </button>
           )}
         </div>
+
+        {mode === 'study' && (
+          <div className="relative mt-3">
+            <Search
+              className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-stone-400"
+              aria-hidden="true"
+            />
+            <input
+              type="search"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Search Farsi verses, words, English or Urdu meanings..."
+              aria-label="Search couplets"
+              className="w-full rounded-xl border border-amber-300/80 bg-white py-2 pl-9 pr-3 text-sm text-stone-900 placeholder:text-stone-400 focus:border-emerald-600 focus:outline-none"
+            />
+          </div>
+        )}
       </div>
 
       {mode === 'study' ? (
         <div className="space-y-4">
-          {page.couplets.map((c) => (
+          {displayCouplets.length === 0 ? (
+            <div className="rounded-2xl border border-dashed border-stone-300 bg-white p-8 text-center text-sm text-stone-500">
+              No couplets matched “{searchQuery.trim()}”.
+            </div>
+          ) : (
+          displayCouplets.map(({ couplet: c, pageLabel }) => (
             <div key={c.id} className="rounded-2xl border border-stone-200 bg-white p-4 shadow-xs sm:p-5">
-              <div className="mb-3 flex items-center justify-between">
-                <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-bold text-emerald-900">
-                  Couplet {c.num}
-                </span>
+              <div className="mb-3 flex items-center justify-between gap-2">
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-bold text-emerald-900">
+                    Couplet {c.num}
+                  </span>
+                  {isSearching && (
+                    <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-semibold text-amber-900">
+                      {pageLabel}
+                    </span>
+                  )}
+                </div>
                 {hideTranslation && (
                   <span className="text-[11px] text-stone-400">Tap any word chip for meaning</span>
                 )}
@@ -233,7 +311,8 @@ export function CoupletsStudio({ lang }: Props) {
                 </div>
               )}
             </div>
-          ))}
+          ))
+          )}
         </div>
       ) : (
         <div className="rounded-2xl border border-stone-200 bg-white p-5 shadow-xs">

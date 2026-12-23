@@ -16,6 +16,21 @@ import { ALL_LESSON_EXERCISES } from '../data/lessonExercises'
 import { LessonExercisesPanel } from './LessonExercisesPanel'
 import type { LangMode, ProgressState } from '../types'
 
+const FA_RUN_RE = /([\u0600-\u06FF\u200C]+(?:[\s،؛؟≠]+[\u0600-\u06FF\u200C]+)*)/g
+
+function renderWithFarsiFont(text: string) {
+  const parts = text.split(FA_RUN_RE)
+  return parts.map((part, i) =>
+    i % 2 === 1 ? (
+      <span key={i} className="font-fa text-[1.04em] font-medium">
+        {part}
+      </span>
+    ) : (
+      part
+    )
+  )
+}
+
 interface Props {
   lang: LangMode
   progress: ProgressState
@@ -624,7 +639,7 @@ export function StudyGuides({
             {showEn && (
               <ul className="list-disc space-y-1 pl-5 text-sm text-stone-800">
                 {activeLesson.keyPointsEn.map((kp, i) => (
-                  <li key={i}>{kp}</li>
+                  <li key={i}>{renderWithFarsiFont(kp)}</li>
                 ))}
               </ul>
             )}

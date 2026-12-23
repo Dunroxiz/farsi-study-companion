@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { CheckCircle2, XCircle, RotateCcw, Shuffle } from 'lucide-react'
+import { UnscrambleBoard } from './UnscrambleBoard'
 import {
   CORE_VERBS,
   PRONOUN_LABELS,
@@ -459,7 +460,6 @@ export function DrillsView({ lang }: Props) {
       {tab === 'unscramble' && (() => {
         const list = shuffleList(banks.unscramble, shuffleSeed)
         const item = list[unscIdx % list.length]
-        const remaining = item.words.filter((w) => !built.includes(w))
         const attempt = built.join(' ')
         const isCorrect = attempt === item.answer
         return (
@@ -468,42 +468,17 @@ export function DrillsView({ lang }: Props) {
               Sentence {(unscIdx % list.length) + 1} of {list.length} — Tap words in the right order
             </div>
 
-            <div
-              dir="rtl"
-              className="mt-4 flex min-h-[68px] flex-wrap items-center gap-2 rounded-2xl border-2 border-dashed border-stone-300 bg-stone-50 p-3"
-            >
-              {built.length === 0 ? (
-                <span className="text-xs text-stone-400" dir="ltr">Tap word chips below to build the sentence...</span>
-              ) : (
-                built.map((w, i) => (
-                  <button
-                    key={i}
-                    onClick={() => {
-                      setBuilt((prev) => prev.filter((_, idx) => idx !== i))
-                      setUnscChecked(false)
-                    }}
-                    className="font-fa rounded-xl bg-emerald-800 px-3 py-1.5 text-base font-semibold text-white"
-                  >
-                    {w}
-                  </button>
-                ))
-              )}
-            </div>
-
-            <div dir="rtl" className="mt-4 flex flex-wrap gap-2">
-              {remaining.map((w, i) => (
-                <button
-                  key={i}
-                  onClick={() => {
-                    setBuilt((prev) => [...prev, w])
-                    setUnscChecked(false)
-                  }}
-                  className="font-fa rounded-xl border border-stone-300 bg-white px-3.5 py-2 text-base font-semibold text-stone-800 hover:border-emerald-500"
-                >
-                  {w}
-                </button>
-              ))}
-            </div>
+            <UnscrambleBoard
+              words={item.words}
+              built={built}
+              onChange={(nextBuilt) => {
+                setBuilt(nextBuilt)
+                setUnscChecked(false)
+              }}
+              variant="large"
+              placeholder="Tap word chips below to build the sentence..."
+              resetKey={`${shuffleSeed}-${unscIdx % list.length}`}
+            />
 
             {unscChecked && (
               <div

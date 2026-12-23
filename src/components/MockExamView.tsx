@@ -15,6 +15,7 @@ import {
 } from 'lucide-react'
 import { EXTRA_MOCK_EXAMS } from '../data/extraMockExams'
 import { LessonExercisesPanel } from './LessonExercisesPanel'
+import { UnscrambleBoard } from './UnscrambleBoard'
 import {
   MOCK_PASSAGES,
   MOCK_TO_PERSIAN,
@@ -654,7 +655,6 @@ export function MockExamView({ lang, progress, onToggleMockSection }: Props) {
         {activeSec === 's9' &&
           UNSCRAMBLE_DRILLS.map((item, idx) => {
             const built = attempt.unscramble[idx] || []
-            const remaining = item.words.filter((w) => !built.includes(w))
             const isComplete = built.length === item.words.length
             const isRight = built.join(' ') === item.answer
             const showResult = isComplete || attempt.checked || revealAll
@@ -665,66 +665,19 @@ export function MockExamView({ lang, progress, onToggleMockSection }: Props) {
                   Sentence {idx + 1} — Tap words in the correct Persian order
                 </p>
 
-                <div
-                  dir="rtl"
-                  className="mt-2.5 flex min-h-[54px] flex-wrap items-center gap-2 rounded-xl border-2 border-dashed border-stone-300 bg-stone-50 p-2.5"
-                >
-                  {built.length === 0 ? (
-                    <span className="text-xs text-stone-400" dir="ltr">Tap word chips below...</span>
-                  ) : (
-                    built.map((w, wi) => (
-                      <button
-                        key={wi}
-                        type="button"
-                        onClick={() =>
-                          setAttempt((prev) => ({
-                            ...prev,
-                            unscramble: {
-                              ...prev.unscramble,
-                              [idx]: built.filter((_, bi) => bi !== wi),
-                            },
-                          }))
-                        }
-                        className="font-fa rounded-lg bg-emerald-800 px-3 py-1.5 text-sm font-semibold text-white"
-                      >
-                        {w}
-                      </button>
-                    ))
-                  )}
-                </div>
-
-                <div dir="rtl" className="mt-2.5 flex flex-wrap gap-2">
-                  {remaining.map((w, wi) => (
-                    <button
-                      key={wi}
-                      type="button"
-                      onClick={() =>
-                        setAttempt((prev) => ({
-                          ...prev,
-                          unscramble: { ...prev.unscramble, [idx]: [...built, w] },
-                        }))
-                      }
-                      className="font-fa rounded-lg border border-stone-300 bg-white px-3 py-1.5 text-sm font-semibold text-stone-800 hover:border-emerald-500"
-                    >
-                      {w}
-                    </button>
-                  ))}
-                  {built.length > 0 && (
-                    <button
-                      type="button"
-                      onClick={() =>
-                        setAttempt((prev) => ({
-                          ...prev,
-                          unscramble: { ...prev.unscramble, [idx]: [] },
-                        }))
-                      }
-                      className="rounded-lg border border-stone-200 px-2.5 py-1.5 text-xs text-stone-500 hover:bg-stone-100"
-                      dir="ltr"
-                    >
-                      Clear
-                    </button>
-                  )}
-                </div>
+                <UnscrambleBoard
+                  words={item.words}
+                  built={built}
+                  onChange={(nextBuilt) =>
+                    setAttempt((prev) => ({
+                      ...prev,
+                      unscramble: { ...prev.unscramble, [idx]: nextBuilt },
+                    }))
+                  }
+                  placeholder="Tap word chips below..."
+                  showClear
+                  resetKey={idx}
+                />
 
                 {showResult && (
                   <div

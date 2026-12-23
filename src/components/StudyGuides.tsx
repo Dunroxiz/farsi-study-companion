@@ -1,6 +1,16 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useMemo, useRef } from 'react'
 import { createPortal } from 'react-dom'
-import { CheckCircle2, Circle, BookOpen, MessageSquare, Sparkles, X } from 'lucide-react'
+import {
+  CheckCircle2,
+  Circle,
+  BookOpen,
+  MessageSquare,
+  Sparkles,
+  X,
+  Search,
+  ArrowRight,
+  ScrollText,
+} from 'lucide-react'
 import { LESSONS } from '../data/lessons'
 import { ALL_LESSON_EXERCISES } from '../data/lessonExercises'
 import { LessonExercisesPanel } from './LessonExercisesPanel'
@@ -30,14 +40,127 @@ export function StudyGuides({
   const [activeId, setActiveId] = useState<string>(initialLessonId || LESSONS[0].id)
   const [subTab, setSubTab] = useState<'guide' | 'exercises'>('guide')
   const [zoomSrc, setZoomSrc] = useState<{ src: string; title: string } | null>(null)
+  const [showGrammarIndex, setShowGrammarIndex] = useState(false)
+  const [grammarQuery, setGrammarQuery] = useState('')
+  const [targetGrammar, setTargetGrammar] = useState<{
+    lessonId: string
+    index: number
+    nonce: number
+  } | null>(null)
+  const [highlightedId, setHighlightedId] = useState<string | null>(null)
+  const lastHandledNonceRef = useRef<number>(0)
+
+  const allGrammarRules = useMemo(
+    () =>
+      LESSONS.flatMap((lesson) =>
+        lesson.grammar.map((rule, index) => ({
+          id: `grammar-${lesson.id}-${index}`,
+          lessonId: lesson.id,
+          book: lesson.book,
+          bookLabelEn: lesson.bookLabelEn,
+          bookLabelUr: lesson.bookLabelUr,
+          lessonNumber: lesson.lessonNumber,
+          lessonTitleFa: lesson.titleFa,
+          lessonTitleEn: lesson.titleEn,
+          grammarIndex: index,
+          rule,
+        }))
+      ),
+    []
+  )
+
+  const filteredGrammarRules = useMemo(() => {
+    const q = grammarQuery.trim().toLowerCase()
+    if (!q) return allGrammarRules
+    return allGrammarRules.filter(
+      (item) =>
+        item.rule.titleEn.toLowerCase().includes(q) ||
+        item.rule.titleUr.toLowerCase().includes(q) ||
+        item.rule.explanationEn.toLowerCase().includes(q) ||
+        item.rule.explanationUr.toLowerCase().includes(q) ||
+        item.lessonTitleEn.toLowerCase().includes(q) ||
+        item.lessonTitleFa.toLowerCase().includes(q) ||
+        item.bookLabelEn.toLowerCase().includes(q) ||
+        item.lessonNumber.toLowerCase().includes(q)
+    )
+  }, [allGrammarRules, grammarQuery])
+
+  const groupedGrammarRules = useMemo(() => {
+    const groups: {
+      book: string
+      labelEn: string
+      labelUr: string
+      items: typeof filteredGrammarRules
+    }[] = []
+    const byBook = new Map<string, (typeof groups)[number]>()
+    for (const item of filteredGrammarRules) {
+      let group = byBook.get(item.book)
+      if (!group) {
+        group = {
+          book: item.book,
+          labelEn: item.bookLabelEn,
+          labelUr: item.bookLabelUr,
+          items: [],
+        }
+        byBook.set(item.book, group)
+        groups.push(group)
+      }
+      group.items.push(item)
+    }
+    return groups
+  }, [filteredGrammarRules])
 
   useEffect(() => {
+    if (initialLessonId === 'grammar') {
+      setShowGrammarIndex(true)
+      return
+    }
     if (initialLessonId) {
+      setShowGrammarIndex(false)
       setActiveId(initialLessonId)
       const found = LESSONS.find((l) => l.id === initialLessonId)
       if (found) setBookFilter(found.book)
     }
   }, [initialLessonId])
+
+  useEffect(() => {
+    if (!targetGrammar || showGrammarIndex || subTab !== 'guide') return
+    if (targetGrammar.lessonId !== activeId) return
+    if (lastHandledNonceRef.current === targetGrammar.nonce) return
+
+    lastHandledNonceRef.current = targetGrammar.nonce
+    const elId = `grammar-${targetGrammar.lessonId}-${targetGrammar.index}`
+    let clearTimer: number | undefined
+    const raf = window.requestAnimationFrame(() => {
+      const el = document.getElementById(elId)
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+        setHighlightedId(elId)
+        clearTimer = window.setTimeout(() => {
+          setHighlightedId((prev) => (prev === elId ? null : prev))
+          setTargetGrammar(null)
+        }, 2600)
+      }
+    })
+
+    return () => {
+      window.cancelAnimationFrame(raf)
+      if (clearTimer) window.clearTimeout(clearTimer)
+    }
+  }, [targetGrammar, showGrammarIndex, subTab, activeId])
+
+  const handleOpenGrammarRule = (lessonId: string, grammarIndex: number) => {
+    setShowGrammarIndex(false)
+    setBookFilter('all')
+    setActiveId(lessonId)
+    setSubTab('guide')
+    onSelectLesson?.(lessonId)
+    setTargetGrammar((prev) => ({
+      lessonId,
+      index: grammarIndex,
+      nonce: (prev?.nonce ?? 0) + 1,
+    }))
+  }
 
   useEffect(() => {
     if (!zoomSrc) return
@@ -74,21 +197,24 @@ export function StudyGuides({
           { key: 'chaar-choob-2', label: 'Chaar Choob Unit 2' },
           { key: 'farsi-6', label: 'Farsi 6' },
           { key: 'qaidah', label: 'Farsi Qaidah' },
-          { key: 'verbs-ref', label: 'All Verbs' },
         ].map((tab) => (
           <button
             key={tab.key}
             onClick={() => {
               const k = tab.key as typeof bookFilter
+              const wasGrammar = showGrammarIndex
+              setShowGrammarIndex(false)
               setBookFilter(k)
               const list = k === 'all' ? LESSONS : LESSONS.filter((l) => l.book === k)
               if (list.length && !list.some((l) => l.id === activeId)) {
                 setActiveId(list[0].id)
                 onSelectLesson?.(list[0].id)
+              } else if (wasGrammar) {
+                onSelectLesson?.(activeId)
               }
             }}
             className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
-              bookFilter === tab.key
+              !showGrammarIndex && bookFilter === tab.key
                 ? 'bg-emerald-800 text-white shadow-xs'
                 : 'border border-stone-200 bg-white text-stone-700 hover:border-emerald-300'
             }`}
@@ -96,8 +222,149 @@ export function StudyGuides({
             {tab.label}
           </button>
         ))}
+
+        <button
+          type="button"
+          onClick={() => {
+            setShowGrammarIndex(true)
+            onSelectLesson?.('grammar')
+          }}
+          aria-pressed={showGrammarIndex}
+          className={`inline-flex shrink-0 items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
+            showGrammarIndex
+              ? 'bg-amber-400 text-stone-950 shadow-xs'
+              : 'border border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100'
+          }`}
+        >
+          <ScrollText className="h-3.5 w-3.5" aria-hidden="true" />
+          Grammar Rules ({allGrammarRules.length})
+        </button>
+
+        <button
+          onClick={() => {
+            const wasGrammar = showGrammarIndex
+            setShowGrammarIndex(false)
+            setBookFilter('verbs-ref')
+            const list = LESSONS.filter((l) => l.book === 'verbs-ref')
+            if (list.length && !list.some((l) => l.id === activeId)) {
+              setActiveId(list[0].id)
+              onSelectLesson?.(list[0].id)
+            } else if (wasGrammar) {
+              onSelectLesson?.(activeId)
+            }
+          }}
+          className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
+            !showGrammarIndex && bookFilter === 'verbs-ref'
+              ? 'bg-emerald-800 text-white shadow-xs'
+              : 'border border-stone-200 bg-white text-stone-700 hover:border-emerald-300'
+          }`}
+        >
+          All Verbs
+        </button>
       </div>
 
+      {showGrammarIndex ? (
+        <section className="animate-page-in space-y-4">
+          <div className="rounded-2xl border border-stone-200 bg-white p-4 shadow-xs sm:p-5">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <h3 className="text-lg font-bold text-stone-900">
+                  All Grammar Rules ({filteredGrammarRules.length})
+                </h3>
+                {showEn && (
+                  <p className="text-xs text-stone-500">
+                    Click any rule to jump straight to that lesson and exact section.
+                  </p>
+                )}
+                {showUr && (
+                  <p className="font-ur-tight text-xs text-emerald-800">
+                    کسی بھی اصول پر کلک کریں اور سیدھا اسی سبق اور حصے پر پہنچیں۔
+                  </p>
+                )}
+              </div>
+
+              <div className="relative w-full sm:w-72">
+                <Search
+                  className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-stone-400"
+                  aria-hidden="true"
+                />
+                <input
+                  type="search"
+                  value={grammarQuery}
+                  onChange={(e) => setGrammarQuery(e.target.value)}
+                  placeholder="Search rules or lessons..."
+                  aria-label="Search grammar rules"
+                  className="w-full rounded-xl border border-stone-300 bg-stone-50 py-2 pl-9 pr-3 text-sm text-stone-900 placeholder:text-stone-400 focus:border-emerald-600 focus:bg-white focus:outline-none"
+                />
+              </div>
+            </div>
+          </div>
+
+          {groupedGrammarRules.length === 0 ? (
+            <div className="rounded-2xl border border-dashed border-stone-300 bg-white p-8 text-center text-sm text-stone-500">
+              No grammar rules matched “{grammarQuery}”.
+            </div>
+          ) : (
+            <div className="space-y-5">
+              {groupedGrammarRules.map((group) => (
+                <div key={group.book} className="space-y-2.5">
+                  <div className="flex flex-wrap items-baseline gap-2 px-1">
+                    <h4 className="text-sm font-bold text-emerald-900">{group.labelEn}</h4>
+                    {showUr && (
+                      <span className="font-ur-tight text-xs text-stone-500">{group.labelUr}</span>
+                    )}
+                    <span className="text-xs font-medium text-stone-400">
+                      ({group.items.length})
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-1 gap-2.5 md:grid-cols-2">
+                    {group.items.map((item) => (
+                      <button
+                        key={item.id}
+                        type="button"
+                        onClick={() => handleOpenGrammarRule(item.lessonId, item.grammarIndex)}
+                        className="group flex flex-col justify-between rounded-2xl border border-stone-200 bg-white p-4 text-left shadow-xs transition hover:border-emerald-400 hover:bg-emerald-50/40"
+                      >
+                        <div>
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="rounded-md bg-emerald-50 px-2 py-0.5 text-[11px] font-semibold text-emerald-800">
+                              {item.lessonNumber} · {item.lessonTitleFa}
+                            </span>
+                            <ArrowRight
+                              className="h-4 w-4 shrink-0 text-stone-300 transition group-hover:translate-x-0.5 group-hover:text-emerald-700"
+                              aria-hidden="true"
+                            />
+                          </div>
+
+                          <p className="mt-2 text-sm font-bold text-stone-900 group-hover:text-emerald-900">
+                            {item.rule.titleEn}
+                          </p>
+                          {showUr && (
+                            <p className="font-ur-tight mt-0.5 text-xs font-semibold text-emerald-800">
+                              {item.rule.titleUr}
+                            </p>
+                          )}
+                          {showEn && (
+                            <p className="mt-1 line-clamp-2 text-xs text-stone-600">
+                              {item.rule.explanationEn}
+                            </p>
+                          )}
+                          {showUr && !showEn && (
+                            <p className="font-ur-tight mt-1 line-clamp-2 text-xs text-stone-600">
+                              {item.rule.explanationUr}
+                            </p>
+                          )}
+                        </div>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
+      ) : (
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
         {/* Lesson Selector List */}
         <aside className="flex gap-2 overflow-x-auto pb-2 lg:col-span-4 lg:flex-col lg:overflow-visible lg:pb-0">
@@ -107,10 +374,12 @@ export function StudyGuides({
             return (
               <button
                 key={lesson.id}
-                onClick={() => {
-                  setActiveId(lesson.id)
-                  onSelectLesson?.(lesson.id)
-                }}
+              onClick={() => {
+                setTargetGrammar(null)
+                setHighlightedId(null)
+                setActiveId(lesson.id)
+                onSelectLesson?.(lesson.id)
+              }}
                 className={`flex min-w-[210px] shrink-0 items-start justify-between rounded-xl border p-3 text-left transition lg:min-w-0 ${
                   selected
                     ? 'border-emerald-600 bg-emerald-50 shadow-xs'
@@ -240,8 +509,19 @@ export function StudyGuides({
           )}
 
           {/* Grammar Sections */}
-          {activeLesson.grammar.map((g, idx) => (
-            <div key={idx} className="rounded-2xl border border-stone-200 bg-white p-4 shadow-xs sm:p-5">
+          {activeLesson.grammar.map((g, idx) => {
+            const gId = `grammar-${activeLesson.id}-${idx}`
+            const isHighlighted = highlightedId === gId
+            return (
+            <div
+              key={idx}
+              id={gId}
+              className={`scroll-mt-24 rounded-2xl border p-4 shadow-xs transition-all duration-500 sm:p-5 ${
+                isHighlighted
+                  ? 'border-emerald-500 bg-emerald-50/70 ring-2 ring-emerald-500/60'
+                  : 'border-stone-200 bg-white'
+              }`}
+            >
               <h4 className="text-base font-bold text-stone-900">{g.titleEn}</h4>
               {showUr && <p className="font-ur-tight text-sm font-semibold text-emerald-800">{g.titleUr}</p>}
               {showEn && <p className="mt-1.5 text-sm text-stone-600">{g.explanationEn}</p>}
@@ -252,11 +532,19 @@ export function StudyGuides({
                   <table className="w-full min-w-[340px] border-collapse text-sm">
                     <thead>
                       <tr className="border-b border-stone-200 bg-stone-50">
-                        {g.tableHeaders.map((h, i) => (
-                          <th key={i} className="px-3 py-2 text-left text-xs font-semibold text-stone-700">
-                            {h}
-                          </th>
-                        ))}
+                        {g.tableHeaders.map((h, i) => {
+                          const isRtlCol = g.rows!.some((r) => /[\u0600-\u06FF]/.test(r.cells[i] || ''))
+                          return (
+                            <th
+                              key={i}
+                              className={`px-3 py-2 text-xs font-semibold text-stone-700 ${
+                                isRtlCol ? 'text-right' : 'text-left'
+                              }`}
+                            >
+                              {h}
+                            </th>
+                          )
+                        })}
                       </tr>
                     </thead>
                     <tbody>
@@ -291,7 +579,8 @@ export function StudyGuides({
                 </ul>
               )}
             </div>
-          ))}
+            )
+          })}
 
           {/* Spoken vs Written */}
           {activeLesson.spokenVsWritten && activeLesson.spokenVsWritten.length > 0 && (
@@ -369,6 +658,7 @@ export function StudyGuides({
           )}
         </article>
       </div>
+      )}
 
       {/* Fullscreen Image Zoom Modal */}
       {zoomSrc &&

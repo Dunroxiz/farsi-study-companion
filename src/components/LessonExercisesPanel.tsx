@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { CheckCircle2, XCircle, Trash2 } from 'lucide-react'
 import { CORE_VERBS } from '../data/verbsAndDrills'
+import { UnscrambleBoard } from './UnscrambleBoard'
 import type { LangMode, LessonExerciseGroup } from '../types'
 
 interface Props {
@@ -235,68 +236,25 @@ export function LessonExercisesPanel({ lessonId, groups, lang, onZoomImage }: Pr
               {g.unscrambleItems.map((it) => {
                 const k = `${g.id}-${it.id}`
                 const built = saved.unscramble[k] || []
-                const remaining = it.words.filter((w) => !built.includes(w))
                 const complete = built.length === it.words.length
                 const right = built.join(' ') === it.answer
                 return (
                   <div key={k} className="rounded-xl border border-stone-100 bg-stone-50/60 p-3">
                     <p className="text-xs font-semibold text-stone-500">Sentence {it.id}</p>
-                    <div
-                      dir="rtl"
-                      className="mt-2 flex min-h-[48px] flex-wrap items-center gap-1.5 rounded-xl border-2 border-dashed border-stone-300 bg-white p-2"
-                    >
-                      {built.length === 0 ? (
-                        <span className="text-xs text-stone-400" dir="ltr">Tap word chips below...</span>
-                      ) : (
-                        built.map((w, wi) => (
-                          <button
-                            key={wi}
-                            type="button"
-                            onClick={() =>
-                              updateLesson((prev) => ({
-                                ...prev,
-                                unscramble: { ...prev.unscramble, [k]: built.filter((_, bi) => bi !== wi) },
-                              }))
-                            }
-                            className="font-fa rounded-lg bg-emerald-800 px-2.5 py-1 text-sm font-semibold text-white"
-                          >
-                            {w}
-                          </button>
-                        ))
-                      )}
-                    </div>
-                    <div dir="rtl" className="mt-2 flex flex-wrap gap-1.5">
-                      {remaining.map((w, wi) => (
-                        <button
-                          key={wi}
-                          type="button"
-                          onClick={() =>
-                            updateLesson((prev) => ({
-                              ...prev,
-                              unscramble: { ...prev.unscramble, [k]: [...built, w] },
-                            }))
-                          }
-                          className="font-fa rounded-lg border border-stone-300 bg-white px-2.5 py-1 text-sm font-medium text-stone-800 hover:border-emerald-500"
-                        >
-                          {w}
-                        </button>
-                      ))}
-                      {built.length > 0 && (
-                        <button
-                          type="button"
-                          onClick={() =>
-                            updateLesson((prev) => ({
-                              ...prev,
-                              unscramble: { ...prev.unscramble, [k]: [] },
-                            }))
-                          }
-                          className="rounded-lg border border-stone-200 px-2 py-1 text-xs text-stone-500"
-                          dir="ltr"
-                        >
-                          Clear
-                        </button>
-                      )}
-                    </div>
+                    <UnscrambleBoard
+                      words={it.words}
+                      built={built}
+                      onChange={(nextBuilt) =>
+                        updateLesson((prev) => ({
+                          ...prev,
+                          unscramble: { ...prev.unscramble, [k]: nextBuilt },
+                        }))
+                      }
+                      variant="compact"
+                      placeholder="Tap word chips below..."
+                      showClear
+                      resetKey={k}
+                    />
                     {complete && (
                       <div className={`mt-2 rounded-lg p-2 text-xs ${right ? 'bg-emerald-50 text-emerald-900' : 'bg-rose-50 text-rose-900'}`}>
                         <strong>{right ? 'Correct!' : 'Correct order:'}</strong>{' '}

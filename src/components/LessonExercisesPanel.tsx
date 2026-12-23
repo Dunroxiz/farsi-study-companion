@@ -4,6 +4,50 @@ import { CORE_VERBS } from '../data/verbsAndDrills'
 import { UnscrambleBoard } from './UnscrambleBoard'
 import type { LangMode, LessonExerciseGroup } from '../types'
 
+const URDU_SPECIFIC_RE = /[ےںہھٹڈڑ۔ؤۓ]/
+const ARABIC_SCRIPT_RE = /[\u0600-\u06FF]/
+const LATIN_RE = /[A-Za-z]/
+const FA_RUN_RE = /([\u0600-\u06FF\u200C]+(?:[\s،؛؟≠]+[\u0600-\u06FF\u200C]+)*)/g
+
+function renderWrittenPrompt(id: string, prompt: string) {
+  if (URDU_SPECIFIC_RE.test(prompt)) {
+    return (
+      <p className="font-ur text-base font-semibold text-stone-900">
+        {id}. {prompt}
+      </p>
+    )
+  }
+  if (ARABIC_SCRIPT_RE.test(prompt) && !LATIN_RE.test(prompt)) {
+    return (
+      <p className="font-fa text-base font-semibold text-stone-900">
+        {id}. {prompt}
+      </p>
+    )
+  }
+  if (ARABIC_SCRIPT_RE.test(prompt)) {
+    const parts = prompt.split(FA_RUN_RE)
+    return (
+      <p className="text-sm font-semibold text-stone-900">
+        {id}.{' '}
+        {parts.map((part, i) =>
+          i % 2 === 1 ? (
+            <span key={i} className="font-fa text-[1.04em] font-semibold">
+              {part}
+            </span>
+          ) : (
+            part
+          )
+        )}
+      </p>
+    )
+  }
+  return (
+    <p className="text-sm font-semibold text-stone-900">
+      {id}. {prompt}
+    </p>
+  )
+}
+
 interface Props {
   lessonId: string
   groups: LessonExerciseGroup[]
@@ -277,9 +321,7 @@ export function LessonExercisesPanel({ lessonId, groups, lang, onZoomImage }: Pr
                 const shown = !!revealed[k]
                 return (
                   <div key={k} className="rounded-xl border border-stone-100 bg-stone-50/60 p-3">
-                    <p className={`text-sm font-semibold text-stone-900 ${/[\u0600-\u06FF]/.test(it.prompt) ? 'font-ur text-base' : ''}`}>
-                      {it.id}. {it.prompt}
-                    </p>
+                    {renderWrittenPrompt(it.id, it.prompt)}
                     {it.promptSub && <p className="font-fa mt-1 text-sm text-stone-600">{it.promptSub}</p>}
                     <textarea
                       dir={it.rtl ? 'rtl' : 'ltr'}

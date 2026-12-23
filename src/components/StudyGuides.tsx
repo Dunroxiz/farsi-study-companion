@@ -701,7 +701,7 @@ export function StudyGuides({
 
               {g.tableHeaders && g.rows && (
                 <div className="mt-3 overflow-x-auto">
-                  <table className="w-full min-w-[340px] border-collapse text-sm">
+                  <table className="w-full table-auto border-collapse text-xs sm:text-sm">
                     <thead>
                       <tr className="border-b border-stone-200 bg-stone-50">
                         {g.tableHeaders.map((h, i) => {
@@ -709,7 +709,7 @@ export function StudyGuides({
                           return (
                             <th
                               key={i}
-                              className={`px-3 py-2 text-xs font-semibold text-stone-700 ${
+                              className={`px-1.5 py-2 text-[11px] font-semibold text-stone-700 sm:px-3 sm:text-xs ${
                                 isRtlCol ? 'text-right' : 'text-left'
                               }`}
                             >
@@ -727,8 +727,8 @@ export function StudyGuides({
                             return (
                               <td
                                 key={ci}
-                                className={`px-3 py-2 text-stone-800 ${
-                                  /[\u0600-\u06FF]/.test(cell) ? 'font-fa text-base' : 'text-xs sm:text-sm'
+                                className={`break-words px-1.5 py-2 align-top text-stone-800 sm:px-3 ${
+                                  /[\u0600-\u06FF]/.test(cell) ? 'font-fa text-sm sm:text-base' : 'text-xs sm:text-sm'
                                 }`}
                               >
                                 {renderTableCell(cell, colRule)}
@@ -767,20 +767,20 @@ export function StudyGuides({
                 Spoken vs. Written Persian (گفتاری / نوشتاری)
               </div>
               <div className="overflow-x-auto">
-                <table className="w-full min-w-[320px] border-collapse text-sm">
+                <table className="w-full table-auto border-collapse text-xs sm:text-sm">
                   <thead>
-                    <tr className="border-b border-sky-200 text-xs text-sky-900">
-                      <th className="px-2 py-2 text-right">گفتاری (Spoken)</th>
-                      <th className="px-2 py-2 text-right">نوشتاری (Written)</th>
-                      <th className="px-2 py-2 text-left">Meaning</th>
+                    <tr className="border-b border-sky-200 text-[11px] text-sky-900 sm:text-xs">
+                      <th className="px-1.5 py-2 text-right sm:px-2">گفتاری (Spoken)</th>
+                      <th className="px-1.5 py-2 text-right sm:px-2">نوشتاری (Written)</th>
+                      <th className="px-1.5 py-2 text-left sm:px-2">Meaning</th>
                     </tr>
                   </thead>
                   <tbody>
                     {activeLesson.spokenVsWritten.map((s, si) => (
                       <tr key={si} className="border-b border-sky-100 last:border-0">
-                        <td className="font-fa px-2 py-2 text-base text-stone-900">{s.spoken}</td>
-                        <td className="font-fa px-2 py-2 text-base text-stone-900">{s.written}</td>
-                        <td className="px-2 py-2 text-xs text-stone-700">
+                        <td className="font-fa break-words px-1.5 py-2 align-top text-sm text-stone-900 sm:px-2 sm:text-base">{s.spoken}</td>
+                        <td className="font-fa break-words px-1.5 py-2 align-top text-sm text-stone-900 sm:px-2 sm:text-base">{s.written}</td>
+                        <td className="break-words px-1.5 py-2 align-top text-xs text-stone-700 sm:px-2">
                           {showEn && <div>{s.en}</div>}
                           {showUr && <div className="font-ur-tight text-stone-600">{s.ur}</div>}
                         </td>

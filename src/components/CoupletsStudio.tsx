@@ -139,7 +139,6 @@ export function CoupletsStudio({ lang }: Props) {
               <div className="mb-3 flex items-center justify-between">
                 <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-bold text-emerald-900">
                   Couplet {c.num}
-                  {c.origPage ? <span className="ml-1 font-normal text-emerald-700">· p.{c.origPage}</span> : null}
                 </span>
                 {hideTranslation && (
                   <span className="text-[11px] text-stone-400">Tap any word chip for meaning</span>

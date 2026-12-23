@@ -380,12 +380,12 @@ export const LESSONS: LessonGuide[] = [
     bookLabelUr: 'چارچوب ۱ — فصل اول (بودن)',
     lessonNumber: 'Lesson 5',
     titleFa: 'امروز شنبه است',
-    titleEn: 'Today is Saturday (Days, Iranian Months, Seasons, Time & Ordinals)',
-    titleUr: 'آج ہفتہ ہے (دن، مہینے، موسم، وقت اور اعدادِ ترتیبی)',
+    titleEn: 'Today is Saturday (Days, Seasons, Time, Dates & Ordinals)',
+    titleUr: 'آج ہفتہ ہے (دن، موسم، وقت، تاریخ اور اعدادِ ترتیبی)',
     summaryEn:
-      'Master the 7 days of the week, Iranian Solar Hijri months grouped by season, telling time (quarter past, half past, quarter to), dates, and ordinal numbers (اول/یکم، دوم، سوم…).',
+      'Master the 7 days of the week, the four seasons, telling time (quarter past, half past, quarter to), dates, and ordinal numbers (اول/یکم، دوم، سوم…).',
     summaryUr:
-      'ہفتے کے سات دن، ایرانی مہینے اور چار موسم، وقت بتانا (ربع، نیم، یک ربع مانده)، تاریخ اور اعدادِ ترتیبی (اول/یکم، دوم، سوم…)۔',
+      'ہفتے کے سات دن، چار موسم، وقت بتانا (ربع، نیم، یک ربع مانده)، تاریخ اور اعدادِ ترتیبی (اول/یکم، دوم، سوم…)۔',
     readingText: {
       fa: 'اِمروز شَنبه اَست. شَنبه روزِ اَوَّلِ هَفته اَست. روزهایِ اَوَّل، دُوُّم، سُوُّم، چَهارُم و پَنجُم روزهایِ کاری هَستَند و مَریَم دَر این روزها به مَدرِسه می‌رَوَد. فَردا یَک‌شَنبه اَست و مَریَم اِمتِحان دارَد.',
       en: 'Today is Saturday. Saturday is the first day of the week. The 1st, 2nd, 3rd, 4th, and 5th days are working days and Maryam goes to school. Tomorrow is Sunday and Maryam has an exam.',
@@ -409,16 +409,16 @@ export const LESSONS: LessonGuide[] = [
         ],
       },
       {
-        titleEn: '4 Seasons & Iranian Months',
-        titleUr: 'چار موسم اور ایرانی مہینے',
-        explanationEn: 'Note: Farsi 6 also covers Gregorian months in Persian (ژانویه، فوریه، مارس…).',
-        explanationUr: 'نوٹ: فارسی ۶ میں عیسوی مہینے (ژانویه، فوریه، مارس…) بھی شامل ہیں۔',
-        tableHeaders: ['Season (فصل)', 'Months (ماه)', 'English / Urdu'],
+        titleEn: '4 Seasons (چهار فصل)',
+        titleUr: 'چار موسم',
+        explanationEn: 'Learn the 4 seasons in order (اول، دوم، سوم، چهارم). Note: Farsi 6 Lesson 10 covers Gregorian months in Persian (ژانویه، فوریه، مارس…).',
+        explanationUr: 'چاروں موسم ترتیب سے یاد کریں (اول، دوم، سوم، چهارم)۔ عیسوی مہینے فارسی ۶ سبق ۱۰ میں ہیں۔',
+        tableHeaders: ['Order', 'Season (فصل)', 'English', 'Urdu'],
         rows: [
-          { cells: ['بَهار (Spring / بہار)', 'فَروَردین، اُردیبهشت، خُرداد', 'Months 1–3'] },
-          { cells: ['تابِستان (Summer / گرمی)', 'تیر، مُرداد، شَهریوَر', 'Months 4–6'] },
-          { cells: ['پاییز (Autumn / خزاں)', 'مِهر، آبان، آذَر', 'Months 7–9'] },
-          { cells: ['زِمِستان (Winter / سردی)', 'دِی، بَهمَن، اِسفَند', 'Months 10–12'] },
+          { cells: ['فصلِ اَوَّل (1st)', 'بَهار', 'Spring', 'بہار'] },
+          { cells: ['فصلِ دُوُّم (2nd)', 'تابِستان', 'Summer', 'گرمی'] },
+          { cells: ['فصلِ سُوُّم (3rd)', 'پاییز', 'Autumn', 'خزاں'] },
+          { cells: ['فصلِ چَهارُم (4th)', 'زِمِستان', 'Winter', 'سردی'] },
         ],
       },
       {
@@ -434,8 +434,8 @@ export const LESSONS: LessonGuide[] = [
       },
     ],
     spokenVsWritten: [
-      { spoken: 'اِمروز چَندُم مِهره؟', written: 'اِمروز چَندُمِ مِهر اَست؟', en: 'What date of Mehr is today?', ur: 'آج مہر کی کون سی تاریخ ہے؟' },
-      { spoken: 'اِمروز دُوُّمه', written: 'اِمروز دُوُّمِ مِهر اَست', en: 'Today is 2nd of Mehr', ur: 'آج مہر کی دوسری تاریخ ہے' },
+      { spoken: 'اِمروز چَندُمه؟', written: 'اِمروز چَندُمِ ماه اَست؟', en: 'What date of the month is today?', ur: 'آج مہینے کی کون سی تاریخ ہے؟' },
+      { spoken: 'اِمروز دُوُّمه', written: 'اِمروز روزِ دُوُّم اَست', en: 'Today is the 2nd', ur: 'آج دوسری تاریخ ہے' },
     ],
     keyPointsEn: [
       'Ordinal pattern: noun + ـِ + ordinal (کلاسِ سوم، طبقهٔ دهم).',

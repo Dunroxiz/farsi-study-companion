@@ -128,7 +128,7 @@ export const EXTRA_MOCK_EXAMS: ExtraMockExam[] = [
       CC_EXERCISES['cc1-l3'][0],
       CC_EXERCISES['cc1-l4'][0],
       CC_EXERCISES['cc1-l4'][2],
-      CC_EXERCISES['cc1-l5'][3],
+      CC_EXERCISES['cc1-l5'][2],
       CC_EXERCISES['cc1-l6'][0],
       CC_EXERCISES['cc2-l7'][1],
       F6_EXERCISES['f6-l11'][1],

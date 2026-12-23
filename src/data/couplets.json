@@ -3,8 +3,8 @@
     "id": "poem-1",
     "pageNum": 1,
     "shortLabel": "Poem 1 · Hamd",
-    "titleEn": "Poem 1 — Hamd: Praise of God Almighty (Couplets 1–8)",
-    "titleUr": "نظم ۱ — حمدِ باری تعالیٰ (اشعار ۱–۸)",
+    "titleEn": "Poem 1 — Hamd: Praise of God Almighty & Closing Supplication (Couplets 1–15)",
+    "titleUr": "نظم ۱ — حمدِ باری تعالیٰ اور اختتامی مناجات (اشعار ۱–۱۵)",
     "couplets": [
       {
         "id": "p1-c1",
@@ -46,8 +46,7 @@
           }
         ],
         "idiomaticEn": "Every moment, a voice echoes from the palace of this universe proclaiming that it has only one Founder and Master Builder.",
-        "idiomaticUr": "اس کائنات کے محل سے ہر لمحہ یہ آواز بلند ہو رہی ہے کہ اس کا صرف ایک ہی بانی اور بنانے والا ہے۔",
-        "origPage": 1
+        "idiomaticUr": "اس کائنات کے محل سے ہر لمحہ یہ آواز بلند ہو رہی ہے کہ اس کا صرف ایک ہی بانی اور بنانے والا ہے۔"
       },
       {
         "id": "p1-c2",
@@ -89,8 +88,7 @@
           }
         ],
         "idiomaticEn": "He has neither any partner nor associate, nor is there anyone who interferes in His work or shares His secrets.",
-        "idiomaticUr": "نہ کوئی اس ذات کا شریک و ساجھی ہے، اور نہ اس کے کاموں میں کوئی دخل دینے والا یا رازدار ہے۔",
-        "origPage": 1
+        "idiomaticUr": "نہ کوئی اس ذات کا شریک و ساجھی ہے، اور نہ اس کے کاموں میں کوئی دخل دینے والا یا رازدار ہے۔"
       },
       {
         "id": "p1-c3",
@@ -127,8 +125,7 @@
           }
         ],
         "idiomaticEn": "He is the Architect who designed the edifice of this world, yet He stands supreme above and distinct from all creation.",
-        "idiomaticUr": "وہی اس جہان کی عمارت کا معمار ہے، اور وہ اس تمام کائنات سے بلند و بالا اور یکتا ہے۔",
-        "origPage": 1
+        "idiomaticUr": "وہی اس جہان کی عمارت کا معمار ہے، اور وہ اس تمام کائنات سے بلند و بالا اور یکتا ہے۔"
       },
       {
         "id": "p1-c4",
@@ -170,8 +167,7 @@
           }
         ],
         "idiomaticEn": "He is One without partner, Ever-Living and Omnipotent; He has existed from eternity and will endure forever, Unique and All-Seeing.",
-        "idiomaticUr": "وہ اکیلا اور لاشریک ہے، زندہ اور قادرِ مطلق ہے؛ نہ اسے کبھی زوال تھا نہ کبھی ہوگا، وہ یکتا اور سب کچھ دیکھنے والا ہے۔",
-        "origPage": 1
+        "idiomaticUr": "وہ اکیلا اور لاشریک ہے، زندہ اور قادرِ مطلق ہے؛ نہ اسے کبھی زوال تھا نہ کبھی ہوگا، وہ یکتا اور سب کچھ دیکھنے والا ہے۔"
       },
       {
         "id": "p1-c5",
@@ -203,8 +199,7 @@
           }
         ],
         "idiomaticEn": "He is the Disposer of the world's affairs, Holy and Eternal; He is the Creator, the Sustainer, the Generous, and the Merciful.",
-        "idiomaticUr": "وہ تمام جہان کے کام بنانے والا، ہر عیب سے پاک اور قدیم ہے؛ وہی خالق، رازق، کریم اور رحیم ہے۔",
-        "origPage": 1
+        "idiomaticUr": "وہ تمام جہان کے کام بنانے والا، ہر عیب سے پاک اور قدیم ہے؛ وہی خالق، رازق، کریم اور رحیم ہے۔"
       },
       {
         "id": "p1-c6",
@@ -236,8 +231,7 @@
           }
         ],
         "idiomaticEn": "He is the Guide and Teacher of the path of religion, and the Bestower of guidance who inspires the knowledge of certainty.",
-        "idiomaticUr": "وہی دین کی راہ کا رہنما اور معلم ہے، اور وہی ہدایت دینے والا اور یقینی علوم کا الہام فرمانے والا ہے۔",
-        "origPage": 1
+        "idiomaticUr": "وہی دین کی راہ کا رہنما اور معلم ہے، اور وہی ہدایت دینے والا اور یقینی علوم کا الہام فرمانے والا ہے۔"
       },
       {
         "id": "p1-c7",
@@ -269,8 +263,7 @@
           }
         ],
         "idiomaticEn": "He is endowed with every attribute of perfection and is far exalted above any need for family or offspring.",
-        "idiomaticUr": "وہ تمام صفاتِ کمال سے متصف ہے، اور بیوی بچوں اور اولاد کی ہر قسم کی احتیاج سے بالاتر اور بے نیاز ہے۔",
-        "origPage": 1
+        "idiomaticUr": "وہ تمام صفاتِ کمال سے متصف ہے، اور بیوی بچوں اور اولاد کی ہر قسم کی احتیاج سے بالاتر اور بے نیاز ہے۔"
       },
       {
         "id": "p1-c8",
@@ -302,8 +295,256 @@
           }
         ],
         "idiomaticEn": "All things have been created by the hand of His power, and their vast multiplicity itself testifies to His Unity.",
-        "idiomaticUr": "تمام مخلوقات اس کی قدرت کے ہاتھ سے وجود میں آئی ہیں، اور ان کی یہ کثرت و ہم آہنگی اس کے ایک ہونے کی گواہ ہے۔",
-        "origPage": 1
+        "idiomaticUr": "تمام مخلوقات اس کی قدرت کے ہاتھ سے وجود میں آئی ہیں، اور ان کی یہ کثرت و ہم آہنگی اس کے ایک ہونے کی گواہ ہے۔"
+      },
+      {
+        "id": "p1-end-1",
+        "num": 9,
+        "lines": [
+          "ذاتِ پاکت بس است یار یکے",
+          "دل یکے، جاں یکے، نگار یکے"
+        ],
+        "words": [
+          {
+            "fa": "ذاتِ پاکت",
+            "en": "Your pure and sacred Being",
+            "ur": "تیری پاکیزہ اور مقدس ذات"
+          },
+          {
+            "fa": "بس است",
+            "en": "Is sufficient",
+            "ur": "کافی ہے"
+          },
+          {
+            "fa": "یار یکے",
+            "en": "One Beloved / Friend",
+            "ur": "محبوب / دوست ایک ہے"
+          },
+          {
+            "fa": "دل یکے",
+            "en": "One heart",
+            "ur": "دل ایک ہے"
+          },
+          {
+            "fa": "جاں یکے",
+            "en": "One soul / life",
+            "ur": "جان / روح ایک ہے"
+          },
+          {
+            "fa": "نگار یکے",
+            "en": "One Beloved (lit. painted idol / sweetheart)",
+            "ur": "اور محبوب (دلبر) ایک ہی ہے"
+          }
+        ],
+        "idiomaticEn": "Your pure Being alone is sufficient—there is but one Friend, one heart, one soul, and one Beloved.",
+        "idiomaticUr": "تیری پاکیزہ ذات ہی کافی ہے، دوست ایک ہے، دل ایک ہے، جان ایک ہے، اور محبوب بھی صرف ایک ہی ہے۔"
+      },
+      {
+        "id": "p1-end-2",
+        "num": 10,
+        "lines": [
+          "ہر کہ گیرد درت بصدق و حضور",
+          "از در و بام ببارد نور"
+        ],
+        "words": [
+          {
+            "fa": "ہر کہ گیرد",
+            "en": "Whoever holds fast to / grasps",
+            "ur": "جو کوئی تھام لیتا ہے / پکڑ لیتا ہے"
+          },
+          {
+            "fa": "درت",
+            "en": "Your threshold / door",
+            "ur": "تیرا دروازہ / چوکھٹ"
+          },
+          {
+            "fa": "بصدق و حضور",
+            "en": "With sincerity and complete presence of heart",
+            "ur": "سچائی اور کامل دلی توجہ (حضورِ قلب) کے ساتھ"
+          },
+          {
+            "fa": "از در و بام",
+            "en": "From door and rooftop (from every direction)",
+            "ur": "دروازے اور چھت سے (یعنی ہر طرف سے)"
+          },
+          {
+            "fa": "ببارد نور",
+            "en": "Divine light showers / rains down",
+            "ur": "الٰہی نور برستا ہے"
+          }
+        ],
+        "idiomaticEn": "Whoever clings to Your threshold with sincerity and devotion, upon him light showers down from every door and rooftop.",
+        "idiomaticUr": "جو کوئی سچائی اور کامل حضورِ قلب کے ساتھ تیرا در تھام لیتا ہے، اس پر در و بام (ہر طرف) سے نور برستا ہے۔"
+      },
+      {
+        "id": "p1-end-3",
+        "num": 11,
+        "lines": [
+          "و آنکہ از ظلِّ قربتِ تو رمید",
+          "بر درِ ہر کہ رفت ذلّت دید"
+        ],
+        "words": [
+          {
+            "fa": "و آنکہ",
+            "en": "And the one who",
+            "ur": "اور وہ شخص جو"
+          },
+          {
+            "fa": "از ظلِّ قربتِ تو",
+            "en": "From the shade of Your nearness",
+            "ur": "تیرے قرب (نزدیکی) کے سائے سے"
+          },
+          {
+            "fa": "رمید",
+            "en": "Fled / turned away",
+            "ur": "بھاگ گیا / دور ہو گیا"
+          },
+          {
+            "fa": "بر درِ ہر کہ رفت",
+            "en": "To whichever door he went",
+            "ur": "وہ جس کسی کے بھی دروازے پر گیا"
+          },
+          {
+            "fa": "ذلّت دید",
+            "en": "Saw humiliation and disgrace",
+            "ur": "اس نے رسوائی اور ذلت دیکھی"
+          }
+        ],
+        "idiomaticEn": "And whoever flees from the shade of Your nearness finds only humiliation at whatever other door he knocks.",
+        "idiomaticUr": "اور جو شخص تیرے قرب کے سائے سے بھاگ کر دور ہو گیا، وہ جس در پر بھی گیا اسے ذلت و رسوائی ہی ملی۔"
+      },
+      {
+        "id": "p1-end-4",
+        "num": 12,
+        "lines": [
+          "اے خداوندِ من گناہم بخش",
+          "سوئے درگاہِ خویش راہم بخش"
+        ],
+        "words": [
+          {
+            "fa": "اے خداوندِ من",
+            "en": "O my Lord and Master",
+            "ur": "اے میرے مالک و پروردگار"
+          },
+          {
+            "fa": "گناہم بخش",
+            "en": "Forgive my sins",
+            "ur": "میرے گناہ بخش دے / معاف فرما"
+          },
+          {
+            "fa": "سوئے درگاہِ خویش",
+            "en": "Toward Your sacred court / threshold",
+            "ur": "اپنی درگاہ / چوکھٹ کی طرف"
+          },
+          {
+            "fa": "راہم بخش",
+            "en": "Grant me the path / guidance",
+            "ur": "مجھے راستہ / ہدایت عطا فرما"
+          }
+        ],
+        "idiomaticEn": "O my Lord! Forgive my sins, and grant me the path leading to Your court.",
+        "idiomaticUr": "اے میرے خداوند! میرے گناہ معاف فرما، اور مجھے اپنی درگاہ کی طرف جانے والا راستہ عطا کر۔"
+      },
+      {
+        "id": "p1-end-5",
+        "num": 13,
+        "lines": [
+          "روشنی بخش در دل و جانم",
+          "پاک کن از گناہِ پنہانم"
+        ],
+        "words": [
+          {
+            "fa": "روشنی بخش",
+            "en": "Bestow light and illumination",
+            "ur": "نور اور روشنی عطا فرما"
+          },
+          {
+            "fa": "در دل و جانم",
+            "en": "Within my heart and soul",
+            "ur": "میرے دل اور میری جان میں"
+          },
+          {
+            "fa": "پاک کن",
+            "en": "Purify / cleanse me",
+            "ur": "پاک و صاف کر دے"
+          },
+          {
+            "fa": "از گناہِ پنہانم",
+            "en": "From my hidden sins",
+            "ur": "میرے پوشیدہ گناہوں سے"
+          }
+        ],
+        "idiomaticEn": "Bestow light into my heart and soul, and cleanse me from my hidden sins.",
+        "idiomaticUr": "میرے دل اور جان میں روشنی بھر دے، اور مجھے میرے تمام پوشیدہ گناہوں سے پاک کر دے۔"
+      },
+      {
+        "id": "p1-end-6",
+        "num": 14,
+        "lines": [
+          "دل ستانی و دلربائی کن",
+          "بہ نگاہے، گرہ کُشائی کُن"
+        ],
+        "words": [
+          {
+            "fa": "دل ستانی",
+            "en": "Captivate / take possession of my heart",
+            "ur": "میرا دل موہ لے / اپنے قبضے میں لے لے"
+          },
+          {
+            "fa": "و دلربائی کن",
+            "en": "Make me your beloved / steal my heart",
+            "ur": "دل چرا لینا / اپنا گرویدہ بنا لینا"
+          },
+          {
+            "fa": "بہ نگاہے",
+            "en": "With a single glance (of grace)",
+            "ur": "اپنی ایک نظرِ کرم سے"
+          },
+          {
+            "fa": "گرہ کُشائی کُن",
+            "en": "Untie knots / resolve difficulties",
+            "ur": "میری تمام مشکلیں اور گرہیں کھول دے"
+          }
+        ],
+        "idiomaticEn": "Captivate and win over my heart; with a single glance, untie all my knots (resolve all my difficulties).",
+        "idiomaticUr": "میرے دل کو موہ لے اور اپنا عاشق / فریفتہ بنا لے، اور اپنی ایک نظرِ کرم سے میری تمام مشکلیں (گرہیں) کھول دے۔"
+      },
+      {
+        "id": "p1-end-7",
+        "num": 15,
+        "lines": [
+          "در دو عالم مرا عزیز توئی",
+          "وآنچہ میخواہم از تو نیز توئی"
+        ],
+        "words": [
+          {
+            "fa": "در دو عالم",
+            "en": "In both worlds (this world and the Hereafter)",
+            "ur": "دونوں جہانوں (دنیا اور آخرت) میں"
+          },
+          {
+            "fa": "مرا عزیز توئی",
+            "en": "You alone are dear and precious to me",
+            "ur": "میرے نزدیک تو ہی سب سے پیارا اور عزیز ہے"
+          },
+          {
+            "fa": "وآنچہ میخواہم",
+            "en": "And whatever I seek / ask for",
+            "ur": "اور جو کچھ میں مانگتا / چاہتا ہوں"
+          },
+          {
+            "fa": "از تو",
+            "en": "From You",
+            "ur": "تجھ سے"
+          },
+          {
+            "fa": "نیز توئی",
+            "en": "Is also You alone",
+            "ur": "وہ بھی تو ہی ہے"
+          }
+        ],
+        "idiomaticEn": "In both worlds, You alone are dear to me; and everything that I seek from You is, in the end, You Yourself.",
+        "idiomaticUr": "دونوں جہانوں میں مجھے صرف تو ہی عزیز ہے، اور جو کچھ میں تجھ سے مانگتا ہوں وہ بھی دراصل تو ہی ہے۔"
       }
     ]
   },
@@ -311,12 +552,12 @@
     "id": "poem-2",
     "pageNum": 2,
     "shortLabel": "Poem 2 · Na'at & Munajat",
-    "titleEn": "Poem 2 — Na'at & Supplication: Praise of the Prophet ﷺ (Couplets 9–38)",
-    "titleUr": "نظم ۲ — نعت و مناجات: در دلم جوشد ثنائے سرورے (اشعار ۹–۳۸)",
+    "titleEn": "Poem 2 — Na'at & Supplication: Praise of the Prophet ﷺ (Couplets 16–45)",
+    "titleUr": "نظم ۲ — نعت و مناجات: در دلم جوشد ثنائے سرورے (اشعار ۱۶–۴۵)",
     "couplets": [
       {
         "id": "p2-c1",
-        "num": 9,
+        "num": 16,
         "lines": [
           "در دلم جوشد ثنائے سرورے",
           "آنکہ در خوبی ندارد ہمسرے"
@@ -354,12 +595,11 @@
           }
         ],
         "idiomaticEn": "Within my heart wells up the praise of a Sovereign Master (ﷺ) who has no equal in beauty and excellence.",
-        "idiomaticUr": "میرے دل میں ایک ایسے عظیم سردار (ﷺ) کی تعریف امنڈ رہی ہے، جن کا حسن و خوبی میں کوئی ثانی نہیں۔",
-        "origPage": 2
+        "idiomaticUr": "میرے دل میں ایک ایسے عظیم سردار (ﷺ) کی تعریف امنڈ رہی ہے، جن کا حسن و خوبی میں کوئی ثانی نہیں۔"
       },
       {
         "id": "p2-c2",
-        "num": 10,
+        "num": 17,
         "lines": [
           "آنکہ جانش عاشقِ یارِ ازل",
           "آنکہ روحش واصلِ آں دلبرے"
@@ -387,12 +627,11 @@
           }
         ],
         "idiomaticEn": "He whose soul is enamored of the Eternal Friend (God), and whose spirit has attained union with that True Beloved.",
-        "idiomaticUr": "وہ ہستی جن کی جان ازل کے دوست (اللہ) کی عاشق ہے، اور جن کی روح اس حقیقی دلبر سے وصال یافتہ ہے۔",
-        "origPage": 2
+        "idiomaticUr": "وہ ہستی جن کی جان ازل کے دوست (اللہ) کی عاشق ہے، اور جن کی روح اس حقیقی دلبر سے وصال یافتہ ہے۔"
       },
       {
         "id": "p2-c3",
-        "num": 11,
+        "num": 18,
         "lines": [
           "آنکہ مجذوبِ عنایاتِ حق است",
           "ہمچو طفلے پروریدہ در برے"
@@ -420,12 +659,11 @@
           }
         ],
         "idiomaticEn": "He who is embraced by the special graces of God, nurtured like a cherished child in a loving lap.",
-        "idiomaticUr": "وہ ہستی جو اللہ کی خاص عنایتوں میں اس طرح پلے بڑھے ہیں جیسے کوئی بچہ ماں کی گود میں ناز و نعم سے پلتا ہے۔",
-        "origPage": 2
+        "idiomaticUr": "وہ ہستی جو اللہ کی خاص عنایتوں میں اس طرح پلے بڑھے ہیں جیسے کوئی بچہ ماں کی گود میں ناز و نعم سے پلتا ہے۔"
       },
       {
         "id": "p2-c4",
-        "num": 12,
+        "num": 19,
         "lines": [
           "آنکہ در برّ و کرم بحرِ عظیم",
           "آنکہ در لطفِ اتم یکتا دُرّے"
@@ -453,12 +691,11 @@
           }
         ],
         "idiomaticEn": "He who is a vast ocean in benevolence and generosity, and a peerless pearl in the perfection of kindness.",
-        "idiomaticUr": "وہ جو نیکی اور کرم نوازی میں ایک عظیم سمندر ہیں، اور کامل ترین لطف و مہربانی میں ایک بے مثال موتی ہیں۔",
-        "origPage": 2
+        "idiomaticUr": "وہ جو نیکی اور کرم نوازی میں ایک عظیم سمندر ہیں، اور کامل ترین لطف و مہربانی میں ایک بے مثال موتی ہیں۔"
       },
       {
         "id": "p2-c5",
-        "num": 13,
+        "num": 20,
         "lines": [
           "آنکہ در جود و سخا ابرِ بہار",
           "آنکہ در فیض و عطا یک خاورے"
@@ -486,12 +723,11 @@
           }
         ],
         "idiomaticEn": "He who is like a spring cloud in generosity and liberality, and a radiant sun in spiritual grace and bestowal.",
-        "idiomaticUr": "وہ جو سخاوت میں بہار کے برسنے والے بادل کی طرح ہیں، اور فیض و عطا میں ایک روشن سورج ہیں۔",
-        "origPage": 2
+        "idiomaticUr": "وہ جو سخاوت میں بہار کے برسنے والے بادل کی طرح ہیں، اور فیض و عطا میں ایک روشن سورج ہیں۔"
       },
       {
         "id": "p2-c6",
-        "num": 14,
+        "num": 21,
         "lines": [
           "آں رحیم و رحمِ حق را آیتے",
           "آں کریم و جودِ حق را مظہرے"
@@ -519,12 +755,11 @@
           }
         ],
         "idiomaticEn": "He is deeply merciful and a sign of Divine mercy; he is supremely generous and the very manifestation of God's bounty.",
-        "idiomaticUr": "وہ سراپا رحیم ہیں اور اللہ کی رحمت کی نشانی ہیں، وہ نہایت کریم ہیں اور اللہ کی سخاوت کا مظہر ہیں۔",
-        "origPage": 2
+        "idiomaticUr": "وہ سراپا رحیم ہیں اور اللہ کی رحمت کی نشانی ہیں، وہ نہایت کریم ہیں اور اللہ کی سخاوت کا مظہر ہیں۔"
       },
       {
         "id": "p2-c7",
-        "num": 15,
+        "num": 22,
         "lines": [
           "آں رخِ فرّخ کہ یک دیدارِ او",
           "زشت رو را میکند خوش منظرے"
@@ -552,12 +787,11 @@
           }
         ],
         "idiomaticEn": "That blessed countenance, a single glimpse of which transforms even the unsightly (in form or soul) into radiant beauty.",
-        "idiomaticUr": "وہ مبارک چہرہ کہ جس کا ایک دیدار کسی بدصورت (اور بدباطن) کو بھی حسین و جمیل بنا دیتا ہے۔",
-        "origPage": 2
+        "idiomaticUr": "وہ مبارک چہرہ کہ جس کا ایک دیدار کسی بدصورت (اور بدباطن) کو بھی حسین و جمیل بنا دیتا ہے۔"
       },
       {
         "id": "p2-c8",
-        "num": 16,
+        "num": 23,
         "lines": [
           "آں دلِ روشن کہ روشن کردہ است",
           "صد درونِ تیرہ را چوں اخترے"
@@ -585,12 +819,11 @@
           }
         ],
         "idiomaticEn": "That luminous heart which has illuminated hundreds of darkened hearts, making them shine like stars.",
-        "idiomaticUr": "وہ روشن دل جس نے سینکڑوں تاریک دلوں کو ستارے کی طرح چمکا کر منور کر دیا ہے۔",
-        "origPage": 2
+        "idiomaticUr": "وہ روشن دل جس نے سینکڑوں تاریک دلوں کو ستارے کی طرح چمکا کر منور کر دیا ہے۔"
       },
       {
         "id": "p2-c9",
-        "num": 17,
+        "num": 24,
         "lines": [
           "احمدِ آخر زماں کز نورِ او",
           "شد دلِ مردم ز خور تاباں ترے"
@@ -618,12 +851,11 @@
           }
         ],
         "idiomaticEn": "Ahmad (ﷺ) of the Latter Age, through whose light the hearts of humanity became more radiant than the sun.",
-        "idiomaticUr": "آخری زمانے کے پیغمبر حضرت احمد (ﷺ) کہ جن کے نور سے لوگوں کے دل سورج سے بھی زیادہ روشن ہو گئے۔",
-        "origPage": 2
+        "idiomaticUr": "آخری زمانے کے پیغمبر حضرت احمد (ﷺ) کہ جن کے نور سے لوگوں کے دل سورج سے بھی زیادہ روشن ہو گئے۔"
       },
       {
         "id": "p2-c10",
-        "num": 18,
+        "num": 25,
         "lines": [
           "از بنی آدم فزوں تر در جمال",
           "و از لآلی پاک تر در گوہرے"
@@ -651,12 +883,11 @@
           }
         ],
         "idiomaticEn": "He surpasses all the children of Adam in beauty, and is purer in essence and noble substance than flawless pearls.",
-        "idiomaticUr": "وہ حسن و جمال میں تمام بنی آدم سے بڑھ کر ہیں، اور اپنے اصل و جوہر (نسب و طہارت) میں بے داغ موتیوں سے بھی زیادہ پاکیزہ ہیں۔",
-        "origPage": 2
+        "idiomaticUr": "وہ حسن و جمال میں تمام بنی آدم سے بڑھ کر ہیں، اور اپنے اصل و جوہر (نسب و طہارت) میں بے داغ موتیوں سے بھی زیادہ پاکیزہ ہیں۔"
       },
       {
         "id": "p3-c1",
-        "num": 19,
+        "num": 26,
         "lines": [
           "پہلوانِ حضرتِ ربِّ جلیل",
           "بر میاں بستہ ز شوکت خنجرے"
@@ -679,12 +910,11 @@
           }
         ],
         "idiomaticEn": "The valiant champion in the court of the Majestic Lord, girded around his waist with a blade of spiritual majesty.",
-        "idiomaticUr": "وہ ربِّ جلیل کے ایسے بہادر پہلوان ہیں جنہوں نے اپنی کمر پر جلال و شوکت کا خنجر باندھ رکھا ہے۔",
-        "origPage": 3
+        "idiomaticUr": "وہ ربِّ جلیل کے ایسے بہادر پہلوان ہیں جنہوں نے اپنی کمر پر جلال و شوکت کا خنجر باندھ رکھا ہے۔"
       },
       {
         "id": "p3-c2",
-        "num": 20,
+        "num": 27,
         "lines": [
           "تیرِ او تیزے بہر میداں نمود",
           "تیغِ او ہر جا نمودہ جوہرے"
@@ -712,12 +942,11 @@
           }
         ],
         "idiomaticEn": "His swift arrow proved its mark in every arena, and his sword displayed its brilliance wherever it was drawn.",
-        "idiomaticUr": "ان کا تیر ہر میدان میں اپنا تیز اثر دکھاتا ہے، اور ان کی تلوار نے ہر جگہ اپنے کمال کے جوہر دکھائے ہیں۔",
-        "origPage": 3
+        "idiomaticUr": "ان کا تیر ہر میدان میں اپنا تیز اثر دکھاتا ہے، اور ان کی تلوار نے ہر جگہ اپنے کمال کے جوہر دکھائے ہیں۔"
       },
       {
         "id": "p3-c3",
-        "num": 21,
+        "num": 28,
         "lines": [
           "عاشقِ صدق و سداد و راستی",
           "دشمنِ کذب و فساد و ہر شرے"
@@ -745,12 +974,11 @@
           }
         ],
         "idiomaticEn": "He is a passionate lover of truth, rectitude, and honesty, and a sworn foe of falsehood, corruption, and every evil.",
-        "idiomaticUr": "وہ سچائی، درستی اور راست بازی کے عاشق ہیں، اور جھوٹ، فساد اور ہر طرح کی برائی کے دشمن ہیں۔",
-        "origPage": 3
+        "idiomaticUr": "وہ سچائی، درستی اور راست بازی کے عاشق ہیں، اور جھوٹ، فساد اور ہر طرح کی برائی کے دشمن ہیں۔"
       },
       {
         "id": "p3-c4",
-        "num": 22,
+        "num": 29,
         "lines": [
           "خواجہ و مر عاجزاں را بندہٗ",
           "بادشاہ و بیکساں را چاکرے"
@@ -778,12 +1006,11 @@
           }
         ],
         "idiomaticEn": "Though a sovereign master, he acts as a servant to the humble; though a king, he attends to the helpless.",
-        "idiomaticUr": "وہ آقا و سردار ہو کر بھی عاجزوں کے خادم ہیں، اور بادشاہ ہو کر بھی بے سہارا لوگوں کے خدمت گزار ہیں۔",
-        "origPage": 3
+        "idiomaticUr": "وہ آقا و سردار ہو کر بھی عاجزوں کے خادم ہیں، اور بادشاہ ہو کر بھی بے سہارا لوگوں کے خدمت گزار ہیں۔"
       },
       {
         "id": "p3-c5",
-        "num": 23,
+        "num": 30,
         "lines": [
           "آں ترحّم ہا کہ خلق از وے بدید",
           "کس ندیدہ در جہاں از مادرے"
@@ -811,12 +1038,11 @@
           }
         ],
         "idiomaticEn": "Such tenderness and compassion as creation witnessed from him, no one in this world has ever experienced even from a mother.",
-        "idiomaticUr": "مخلوق نے ان سے جو رحمتیں اور شفقتیں دیکھیں، ویسی شفقت دنیا میں کسی نے اپنی ماں سے بھی نہیں دیکھی۔",
-        "origPage": 3
+        "idiomaticUr": "مخلوق نے ان سے جو رحمتیں اور شفقتیں دیکھیں، ویسی شفقت دنیا میں کسی نے اپنی ماں سے بھی نہیں دیکھی۔"
       },
       {
         "id": "p3-c6",
-        "num": 24,
+        "num": 31,
         "lines": [
           "حُسنِ رویش بہ ز ماہ و آفتاب",
           "خاکِ کویش بہ ز مشک و عنبرے"
@@ -844,12 +1070,11 @@
           }
         ],
         "idiomaticEn": "The beauty of his face outshines the moon and the sun, and the dust of his lane is more fragrant than musk and ambergris.",
-        "idiomaticUr": "ان کے چہرے کا حسن چاند اور سورج سے بھی بڑھ کر ہے، اور ان کی گلی کی خاک مشک و عنبر سے بھی زیادہ خوشبودار ہے۔",
-        "origPage": 3
+        "idiomaticUr": "ان کے چہرے کا حسن چاند اور سورج سے بھی بڑھ کر ہے، اور ان کی گلی کی خاک مشک و عنبر سے بھی زیادہ خوشبودار ہے۔"
       },
       {
         "id": "p3-c7",
-        "num": 25,
+        "num": 32,
         "lines": [
           "مے پریدم سوئے کوئے او مدام",
           "من اگر میداشتم بال و پرے"
@@ -882,12 +1107,11 @@
           }
         ],
         "idiomaticEn": "I would fly unceasingly toward his sacred lane if only I possessed wings and feathers.",
-        "idiomaticUr": "اگر میرے پاس اڑنے کے لیے بال و پر ہوتے تو میں ہمیشہ ان کے کوچے کی طرف پرواز کرتا رہتا۔",
-        "origPage": 3
+        "idiomaticUr": "اگر میرے پاس اڑنے کے لیے بال و پر ہوتے تو میں ہمیشہ ان کے کوچے کی طرف پرواز کرتا رہتا۔"
       },
       {
         "id": "p3-c8",
-        "num": 26,
+        "num": 33,
         "lines": [
           "اُمّی و در علم و حکمت بے نظیر",
           "زیں چہ باشد حجّتِ روشن ترے"
@@ -915,12 +1139,11 @@
           }
         ],
         "idiomaticEn": "Unlettered, yet peerless in knowledge and wisdom—what clearer proof of his divine truth could ever exist?",
-        "idiomaticUr": "وہ اُمّی (کسی انسان سے نہ پڑھے ہوئے) ہونے کے باوجود علم و حکمت میں بے مثال ہیں؛ اس (ان کی سچائی) سے بڑھ کر اور کون سی روشن دلیل ہو سکتی ہے!",
-        "origPage": 3
+        "idiomaticUr": "وہ اُمّی (کسی انسان سے نہ پڑھے ہوئے) ہونے کے باوجود علم و حکمت میں بے مثال ہیں؛ اس (ان کی سچائی) سے بڑھ کر اور کون سی روشن دلیل ہو سکتی ہے!"
       },
       {
         "id": "p4-c1",
-        "num": 27,
+        "num": 34,
         "lines": [
           "ختم شدہ بر نفسِ پاکش ہر کمال",
           "لاجرم شد ختمِ ہر پیغمبرے"
@@ -953,12 +1176,11 @@
           }
         ],
         "idiomaticEn": "Every spiritual perfection culminated in his pure being; thus, he rightfully became the Seal of all Prophets.",
-        "idiomaticUr": "ان کی ذاتِ پاک پر ہر قسم کا کمال مکمل ہو گیا، اسی لیے وہ تمام پیغمبروں کے خاتم (خاتم النبیین) قرار پائے۔",
-        "origPage": 4
+        "idiomaticUr": "ان کی ذاتِ پاک پر ہر قسم کا کمال مکمل ہو گیا، اسی لیے وہ تمام پیغمبروں کے خاتم (خاتم النبیین) قرار پائے۔"
       },
       {
         "id": "p4-c2",
-        "num": 28,
+        "num": 35,
         "lines": [
           "آفتابِ ہر زمین و ہر زماں",
           "رہبرِ ہر اسود و ہر احمرے"
@@ -986,12 +1208,11 @@
           }
         ],
         "idiomaticEn": "He is the sun for every land and every age, and the universal guide for people of every race and color.",
-        "idiomaticUr": "وہ ہر زمین اور ہر زمانے کے لیے روشن آفتاب ہیں، اور ہر کالے اور گورے (پوری انسانیت) کے رہبر ہیں۔",
-        "origPage": 4
+        "idiomaticUr": "وہ ہر زمین اور ہر زمانے کے لیے روشن آفتاب ہیں، اور ہر کالے اور گورے (پوری انسانیت) کے رہبر ہیں۔"
       },
       {
         "id": "p4-c3",
-        "num": 29,
+        "num": 36,
         "lines": [
           "اے خدا بر وے سلامِ ما رساں",
           "ہم بر اخوانش ز ہر پیغمبرے"
@@ -1019,12 +1240,11 @@
           }
         ],
         "idiomaticEn": "O God! Convey our salutations of peace upon him, and likewise upon all his brethren among the prophets.",
-        "idiomaticUr": "اے خدا! ان (حضرت محمد ﷺ) پر ہمارا سلام پہنچا دے، اور ان کے تمام پیغمبر بھائیوں پر بھی سلام پہنچا دے۔",
-        "origPage": 4
+        "idiomaticUr": "اے خدا! ان (حضرت محمد ﷺ) پر ہمارا سلام پہنچا دے، اور ان کے تمام پیغمبر بھائیوں پر بھی سلام پہنچا دے۔"
       },
       {
         "id": "p4-c4",
-        "num": 30,
+        "num": 37,
         "lines": [
           "ہر رسولے آفتابِ صدق بود",
           "ہر رسولے بود مہرِ انورے"
@@ -1052,12 +1272,11 @@
           }
         ],
         "idiomaticEn": "Every messenger was a sun of truth, and every messenger was a resplendent orb of light.",
-        "idiomaticUr": "ہر رسول سچائی کا آفتاب تھا، اور ہر رسول اپنے زمانے کا نہایت روشن سورج تھا۔",
-        "origPage": 4
+        "idiomaticUr": "ہر رسول سچائی کا آفتاب تھا، اور ہر رسول اپنے زمانے کا نہایت روشن سورج تھا۔"
       },
       {
         "id": "p4-c5",
-        "num": 31,
+        "num": 38,
         "lines": [
           "اوّل آدم آخرِ شاں احمد است",
           "اے خنک آنکس کہ بیند آخرے"
@@ -1085,12 +1304,11 @@
           }
         ],
         "idiomaticEn": "The first among them is Adam and the final one is Ahmad (ﷺ); how blessed is the person who beholds this Final Prophet!",
-        "idiomaticUr": "انبیاء کے سلسلے میں پہلے حضرت آدمؑ ہیں اور سب کے آخر میں حضرت احمد ﷺ ہیں؛ کتنا خوش نصیب ہے وہ شخص جو اس آخری نبی کو پا لے!",
-        "origPage": 4
+        "idiomaticUr": "انبیاء کے سلسلے میں پہلے حضرت آدمؑ ہیں اور سب کے آخر میں حضرت احمد ﷺ ہیں؛ کتنا خوش نصیب ہے وہ شخص جو اس آخری نبی کو پا لے!"
       },
       {
         "id": "p4-c6",
-        "num": 32,
+        "num": 39,
         "lines": [
           "انبیاء روشن گہر ہستند لیک",
           "ہست احمد زاں ہمہ روشن ترے"
@@ -1123,12 +1341,11 @@
           }
         ],
         "idiomaticEn": "All the prophets are luminous jewels, yet Ahmad (ﷺ) shines more brilliantly than them all.",
-        "idiomaticUr": "تمام انبیاء روشن موتی ہیں، لیکن حضرت احمد ﷺ ان سب سے بڑھ کر روشن اور منور ہیں۔",
-        "origPage": 4
+        "idiomaticUr": "تمام انبیاء روشن موتی ہیں، لیکن حضرت احمد ﷺ ان سب سے بڑھ کر روشن اور منور ہیں۔"
       },
       {
         "id": "p5-c1",
-        "num": 33,
+        "num": 40,
         "lines": [
           "ہر رسولے کو طریقِ حق نمود",
           "جانِ ما قرباں براں حق پرورے"
@@ -1156,12 +1373,11 @@
           }
         ],
         "idiomaticEn": "Every messenger who demonstrated the path of truth—may our very lives be sacrificed for that champion of truth.",
-        "idiomaticUr": "ہر وہ رسول جس نے حق کا راستہ دکھایا، اس حق پرست ہستی پر ہماری جان قربان ہو۔",
-        "origPage": 5
+        "idiomaticUr": "ہر وہ رسول جس نے حق کا راستہ دکھایا، اس حق پرست ہستی پر ہماری جان قربان ہو۔"
       },
       {
         "id": "p5-c2",
-        "num": 34,
+        "num": 41,
         "lines": [
           "اے خداوندم بخیلِ انبیاء",
           "کش فرستادی بفضل و فرّے"
@@ -1189,12 +1405,11 @@
           }
         ],
         "idiomaticEn": "O my Lord! By the noble company of prophets whom You sent into the world with grace and majesty—",
-        "idiomaticUr": "اے میرے خداوند! انبیاء کی اس مقدس جماعت کے واسطے سے جنہیں تو نے اپنے فضل اور شان و شوکت کے ساتھ بھیجا۔",
-        "origPage": 5
+        "idiomaticUr": "اے میرے خداوند! انبیاء کی اس مقدس جماعت کے واسطے سے جنہیں تو نے اپنے فضل اور شان و شوکت کے ساتھ بھیجا۔"
       },
       {
         "id": "p5-c3",
-        "num": 35,
+        "num": 42,
         "lines": [
           "معرفت ہم دہ چو بخشیدی دلم",
           "مے بدہ زاں ساں کہ دادی صفدرے"
@@ -1222,12 +1437,11 @@
           }
         ],
         "idiomaticEn": "Grant me Divine recognition just as You granted me a heart—bestow it upon me in the same measure You granted to Safdar (Hazrat Ali).",
-        "idiomaticUr": "جس طرح تو نے مجھے دل عطا فرمایا ہے، اسی طرح مجھے اپنی معرفت بھی عطا کر، اور ویسی معرفت عطا کر جیسی تو نے صفدر (حضرت علیؓ) کو عطا کی تھی۔",
-        "origPage": 5
+        "idiomaticUr": "جس طرح تو نے مجھے دل عطا فرمایا ہے، اسی طرح مجھے اپنی معرفت بھی عطا کر، اور ویسی معرفت عطا کر جیسی تو نے صفدر (حضرت علیؓ) کو عطا کی تھی۔"
       },
       {
         "id": "p5-c4",
-        "num": 36,
+        "num": 43,
         "lines": [
           "اے خداوندم بنامِ مصطفیٰ",
           "مے شدی در ہر مقامے ناصرے"
@@ -1255,12 +1469,11 @@
           }
         ],
         "idiomaticEn": "O my Lord! For the sake of Mustafa (ﷺ), be my Helper and Defender at every station of life.",
-        "idiomaticUr": "اے میرے رب! حضرت مصطفیٰ ﷺ کے نام کے طفیل ہر مقام اور ہر مرحلے پر میرا مددگار بن جا۔",
-        "origPage": 5
+        "idiomaticUr": "اے میرے رب! حضرت مصطفیٰ ﷺ کے نام کے طفیل ہر مقام اور ہر مرحلے پر میرا مددگار بن جا۔"
       },
       {
         "id": "p5-c5",
-        "num": 37,
+        "num": 44,
         "lines": [
           "دستِ من گیر از رہِ لطف و کرم",
           "در رہم باش یار و یاورے"
@@ -1288,12 +1501,11 @@
           }
         ],
         "idiomaticEn": "Take my hand out of Your pure grace and generosity, and be my Friend and Supporter throughout my journey.",
-        "idiomaticUr": "اپنے لطف و کرم سے میرا ہاتھ تھام لے، اور زندگی کے اس سفر میں میرا دوست اور مددگار بن جا۔",
-        "origPage": 5
+        "idiomaticUr": "اپنے لطف و کرم سے میرا ہاتھ تھام لے، اور زندگی کے اس سفر میں میرا دوست اور مددگار بن جا۔"
       },
       {
         "id": "p5-c6",
-        "num": 38,
+        "num": 45,
         "lines": [
           "تکیہ بر زورِ تو دارم گرچہ من",
           "ہمچو خاکم بلکہ زاں ہم کمترے"
@@ -1321,8 +1533,7 @@
           }
         ],
         "idiomaticEn": "I rely entirely upon Your strength, even though I am as humble as dust—indeed, even lower than that.",
-        "idiomaticUr": "اگرچہ میں مٹی کی طرح حقیر بلکہ اس سے بھی کمتر ہوں، لیکن مجھے صرف تیری ہی قوت و طاقت کا سہارا ہے۔",
-        "origPage": 5
+        "idiomaticUr": "اگرچہ میں مٹی کی طرح حقیر بلکہ اس سے بھی کمتر ہوں، لیکن مجھے صرف تیری ہی قوت و طاقت کا سہارا ہے۔"
       }
     ]
   },
@@ -1330,12 +1541,12 @@
     "id": "poem-3",
     "pageNum": 3,
     "shortLabel": "Poem 3 · Yearning",
-    "titleEn": "Poem 3 — Yearning for Humanity (Couplets 39–41)",
-    "titleUr": "نظم ۳ — دردِ دل برائے طالبانِ حق: بدل دردے کہ دارم (اشعار ۳۹–۴۱)",
+    "titleEn": "Poem 3 — Yearning for Humanity (Couplets 46–48)",
+    "titleUr": "نظم ۳ — دردِ دل برائے طالبانِ حق: بدل دردے کہ دارم (اشعار ۴۶–۴۸)",
     "couplets": [
       {
         "id": "p6-c1",
-        "num": 39,
+        "num": 46,
         "lines": [
           "بدل دردے کہ دارم از برائے طالبانِ حق",
           "نمے گردد بیاں آں درد از تقریرِ کوتاہم"
@@ -1363,12 +1574,11 @@
           }
         ],
         "idiomaticEn": "The anguish I carry in my heart for the seekers of truth cannot be captured by my limited words.",
-        "idiomaticUr": "حق کے متلاشیوں کے لیے میرے دل میں جو تڑپ اور درد ہے، وہ میری عاجزانہ گفتگو سے بیان نہیں ہو سکتا۔",
-        "origPage": 6
+        "idiomaticUr": "حق کے متلاشیوں کے لیے میرے دل میں جو تڑپ اور درد ہے، وہ میری عاجزانہ گفتگو سے بیان نہیں ہو سکتا۔"
       },
       {
         "id": "p6-c2",
-        "num": 40,
+        "num": 47,
         "lines": [
           "دل و جانم چناں مستغرق اندر فکرِ ایشاں است",
           "کہ نے از دل خبر دارم نہ از جانِ خود آگاہم"
@@ -1401,12 +1611,11 @@
           }
         ],
         "idiomaticEn": "My heart and soul are so deeply absorbed in concern for them that I am oblivious to my own heart and unaware of my own self.",
-        "idiomaticUr": "میرا دل و جان ان کی فکر میں اس قدر ڈوبا ہوا ہے کہ مجھے نہ اپنے دل کی خبر ہے اور نہ اپنی جان کا ہوش ہے۔",
-        "origPage": 6
+        "idiomaticUr": "میرا دل و جان ان کی فکر میں اس قدر ڈوبا ہوا ہے کہ مجھے نہ اپنے دل کی خبر ہے اور نہ اپنی جان کا ہوش ہے۔"
       },
       {
         "id": "p6-c3",
-        "num": 41,
+        "num": 48,
         "lines": [
           "بدیں شادم کہ غم از بہرِ مخلوقِ خدا دارم",
           "ازیں در لذّتم کز درد مے خیزد ز دل آہم"
@@ -1434,8 +1643,7 @@
           }
         ],
         "idiomaticEn": "I rejoice that I carry sorrow for the sake of God's creation, and I find deep fulfillment when sighs rise from my heart out of this pain.",
-        "idiomaticUr": "میں اس بات پر خوش ہوں کہ میرے سینے میں مخلوقِ خدا کا غم ہے، اور مجھے اس بات میں لذت ملتی ہے کہ اس درد سے میرے دل سے آہ نکلتی ہے۔",
-        "origPage": 6
+        "idiomaticUr": "میں اس بات پر خوش ہوں کہ میرے سینے میں مخلوقِ خدا کا غم ہے، اور مجھے اس بات میں لذت ملتی ہے کہ اس درد سے میرے دل سے آہ نکلتی ہے۔"
       }
     ]
   },
@@ -1443,12 +1651,12 @@
     "id": "poem-4",
     "pageNum": 4,
     "shortLabel": "Poem 4 · Munajat",
-    "titleEn": "Poem 4 — Munajat: Supplication (Couplets 42–45)",
-    "titleUr": "نظم ۴ — مناجات: اے خدا اے چارہٗ آزارِ ما (اشعار ۴۲–۴۵)",
+    "titleEn": "Poem 4 — Munajat: Supplication (Couplets 49–52)",
+    "titleUr": "نظم ۴ — مناجات: اے خدا اے چارہٗ آزارِ ما (اشعار ۴۹–۵۲)",
     "couplets": [
       {
         "id": "p6-c4",
-        "num": 42,
+        "num": 49,
         "lines": [
           "اے خدا اے چارہٗ آزارِ ما",
           "اے علاجِ گریہ ہائے زارِ ما"
@@ -1476,12 +1684,11 @@
           }
         ],
         "idiomaticEn": "O God! O Remedy for our afflictions, and O Consoler of our bitter weeping!",
-        "idiomaticUr": "اے خدا! اے ہماری تکلیفوں کا چارہ کرنے والے، اور اے ہماری آہ و زاری اور رونے کا مداوا کرنے والے!",
-        "origPage": 6
+        "idiomaticUr": "اے خدا! اے ہماری تکلیفوں کا چارہ کرنے والے، اور اے ہماری آہ و زاری اور رونے کا مداوا کرنے والے!"
       },
       {
         "id": "p6-c5",
-        "num": 43,
+        "num": 50,
         "lines": [
           "اے تو مرہم بخشِ جانِ ریشِ ما",
           "اے تو دلدارِ دلِ غم کیشِ ما"
@@ -1509,12 +1716,11 @@
           }
         ],
         "idiomaticEn": "O You who apply healing balm to our wounded souls, and O Beloved who comforts our sorrow-laden hearts!",
-        "idiomaticUr": "اے ہماری زخمی روح پر مرہم رکھنے والے، اور اے ہمارے غم زدہ دل کو تسلی دینے والے!",
-        "origPage": 6
+        "idiomaticUr": "اے ہماری زخمی روح پر مرہم رکھنے والے، اور اے ہمارے غم زدہ دل کو تسلی دینے والے!"
       },
       {
         "id": "p6-c6",
-        "num": 44,
+        "num": 51,
         "lines": [
           "از کرم برداشتی ہر بارِ ما",
           "و از تو ہر بار و برِ اشجارِ ما"
@@ -1542,12 +1748,11 @@
           }
         ],
         "idiomaticEn": "Out of Your grace You have lifted every burden from us, and from You alone comes every fruit upon our trees.",
-        "idiomaticUr": "تو نے اپنے کرم سے ہمارا ہر بوجھ اٹھا لیا ہے، اور ہمارے درختوں پر لگنے والا ہر پھل اور ثمر بھی تیری ہی دین ہے۔",
-        "origPage": 6
+        "idiomaticUr": "تو نے اپنے کرم سے ہمارا ہر بوجھ اٹھا لیا ہے، اور ہمارے درختوں پر لگنے والا ہر پھل اور ثمر بھی تیری ہی دین ہے۔"
       },
       {
         "id": "p6-c7",
-        "num": 45,
+        "num": 52,
         "lines": [
           "حافظِ مائی از جود و کرم",
           "بیکساں را یاری از لطفِ اتم"
@@ -1575,8 +1780,7 @@
           }
         ],
         "idiomaticEn": "You are our Protector by Your bounty and grace, and the Helper of the helpless through Your consummate kindness.",
-        "idiomaticUr": "تو اپنی سخاوت اور کرم سے ہمارا محافظ ہے، اور اپنے کامل لطف و رحم سے بے سہارا لوگوں کا مددگار ہے۔",
-        "origPage": 6
+        "idiomaticUr": "تو اپنی سخاوت اور کرم سے ہمارا محافظ ہے، اور اپنے کامل لطف و رحم سے بے سہارا لوگوں کا مددگار ہے۔"
       }
     ]
   },
@@ -1584,12 +1788,12 @@
     "id": "poem-5",
     "pageNum": 5,
     "shortLabel": "Poem 5 · Na'at (Short)",
-    "titleEn": "Poem 5 — Na'at: Devotion & Beauty (Couplets 46–47)",
-    "titleUr": "نظم ۵ — نعتِ رسولِ مقبول ﷺ: حُسن و خُلق و دلبری بر تو تمام (اشعار ۴۶–۴۷)",
+    "titleEn": "Poem 5 — Na'at: Devotion & Beauty (Couplets 53–54)",
+    "titleUr": "نظم ۵ — نعتِ رسولِ مقبول ﷺ: حُسن و خُلق و دلبری بر تو تمام (اشعار ۵۳–۵۴)",
     "couplets": [
       {
         "id": "p7-c1",
-        "num": 46,
+        "num": 53,
         "lines": [
           "حُسن و خُلق و دلبری بر تو تمام",
           "صحبے بعد از لقائے تو حرام"
@@ -1617,12 +1821,11 @@
           }
         ],
         "idiomaticEn": "Beauty, sublime character, and charm have reached perfection in you (ﷺ); after beholding you, any other companionship is unthinkable.",
-        "idiomaticUr": "حسن، اخلاق اور دلبری آپ (ﷺ) کی ذات پر مکمل ہو چکی ہے؛ آپ کے دیدار کے بعد اب کسی اور کی صحبت گوارا نہیں۔",
-        "origPage": 7
+        "idiomaticUr": "حسن، اخلاق اور دلبری آپ (ﷺ) کی ذات پر مکمل ہو چکی ہے؛ آپ کے دیدار کے بعد اب کسی اور کی صحبت گوارا نہیں۔"
       },
       {
         "id": "p7-c2",
-        "num": 47,
+        "num": 54,
         "lines": [
           "آں خردمندے کہ او دیوانہ ات",
           "شمعِ بزم است آنکہ او پروانہ ات"
@@ -1650,8 +1853,7 @@
           }
         ],
         "idiomaticEn": "Truly wise is the one who is intoxicated with love for you (ﷺ), and he becomes the candle of the gathering who acts as your devoted moth.",
-        "idiomaticUr": "حقیقی عقلمند وہی ہے جو آپ (ﷺ) کی محبت میں دیوانہ ہے، اور محفل کی شمع وہی ہے جو آپ کا پروانہ ہے۔",
-        "origPage": 7
+        "idiomaticUr": "حقیقی عقلمند وہی ہے جو آپ (ﷺ) کی محبت میں دیوانہ ہے، اور محفل کی شمع وہی ہے جو آپ کا پروانہ ہے۔"
       }
     ]
   },
@@ -1659,12 +1861,12 @@
     "id": "poem-6",
     "pageNum": 6,
     "shortLabel": "Poem 6 · Vindication",
-    "titleEn": "Poem 6 — Na'at & Vindication of the Holy Prophet ﷺ (Couplets 48–59)",
-    "titleUr": "نظم ۶ — نعت و دفاعِ شانِ نبوت: آں شہِ عالم کہ نامش مصطفیٰ (اشعار ۴۸–۵۹)",
+    "titleEn": "Poem 6 — Na'at & Vindication of the Holy Prophet ﷺ (Couplets 55–66)",
+    "titleUr": "نظم ۶ — نعت و دفاعِ شانِ نبوت: آں شہِ عالم کہ نامش مصطفیٰ (اشعار ۵۵–۶۶)",
     "couplets": [
       {
         "id": "p7-c3",
-        "num": 48,
+        "num": 55,
         "lines": [
           "آں شہِ عالم کہ نامش مصطفیٰ",
           "رہبرِ عشّاقِ حق شمسُ الضّحیٰ"
@@ -1692,12 +1894,11 @@
           }
         ],
         "idiomaticEn": "That Monarch of the universe whose name is Mustafa (ﷺ)—he is the Guide of the lovers of God and the radiant Sun of the morning.",
-        "idiomaticUr": "وہ کائنات کے بادشاہ جن کا نام مصطفیٰ (ﷺ) ہے، وہ خدا کے عاشقوں کے رہبر اور چاشت کے روشن سورج ہیں۔",
-        "origPage": 7
+        "idiomaticUr": "وہ کائنات کے بادشاہ جن کا نام مصطفیٰ (ﷺ) ہے، وہ خدا کے عاشقوں کے رہبر اور چاشت کے روشن سورج ہیں۔"
       },
       {
         "id": "p7-c4",
-        "num": 49,
+        "num": 56,
         "lines": [
           "آنکہ ہر نورے طفیلِ نورِ اوست",
           "آنکہ منظورِ خدا منظورِ اوست"
@@ -1725,12 +1926,11 @@
           }
         ],
         "idiomaticEn": "He by whose light every other light shines, and whose sole desire is whatever pleases God.",
-        "idiomaticUr": "وہ ہستی کہ ہر نور انہی کے نور کے طفیل روشن ہے، اور جو کچھ خدا کو پسند ہے وہی ان کی چاہت ہے۔",
-        "origPage": 7
+        "idiomaticUr": "وہ ہستی کہ ہر نور انہی کے نور کے طفیل روشن ہے، اور جو کچھ خدا کو پسند ہے وہی ان کی چاہت ہے۔"
       },
       {
         "id": "p7-c5",
-        "num": 50,
+        "num": 57,
         "lines": [
           "آنکہ بہرِ زندگی آبِ رواں",
           "در معارف ہمچو بحرِ بیکراں"
@@ -1758,12 +1958,11 @@
           }
         ],
         "idiomaticEn": "He who is flowing water of life for spiritual vitality, and a boundless ocean in divine gnosis.",
-        "idiomaticUr": "وہ (روحانی) زندگی کے لیے بہتا ہوا آبِ حیات ہیں، اور معرفت کے علوم میں ایک بے کنار سمندر کی مانند ہیں۔",
-        "origPage": 7
+        "idiomaticUr": "وہ (روحانی) زندگی کے لیے بہتا ہوا آبِ حیات ہیں، اور معرفت کے علوم میں ایک بے کنار سمندر کی مانند ہیں۔"
       },
       {
         "id": "p7-c6",
-        "num": 51,
+        "num": 58,
         "lines": [
           "آنکہ بر صدق و کمالش در جہاں",
           "صد دلیل و حجّتِ روشن عیاں"
@@ -1791,12 +1990,11 @@
           }
         ],
         "idiomaticEn": "He whose truthfulness and perfection are supported in the world by hundreds of manifest proofs and luminous arguments.",
-        "idiomaticUr": "وہ ہستی جن کی سچائی اور کمال پر دنیا میں سینکڑوں روشن دلیلیں اور واضح ثبوت موجود ہیں۔",
-        "origPage": 7
+        "idiomaticUr": "وہ ہستی جن کی سچائی اور کمال پر دنیا میں سینکڑوں روشن دلیلیں اور واضح ثبوت موجود ہیں۔"
       },
       {
         "id": "p7-c7",
-        "num": 52,
+        "num": 59,
         "lines": [
           "شرمت آید کے بننگِ ناچیز و پست",
           "مے نہی نامِ یکے شہوت پرست"
@@ -1824,12 +2022,11 @@
           }
         ],
         "idiomaticEn": "Shame on you (O critic!) that with a vile and base slander you dare label such a noble soul a sensualist!",
-        "idiomaticUr": "(اے معترض!) تجھے شرم آنی چاہیے کہ تو ایسی عظیم ہستی پر حقیر اور پست تہمت لگاتے ہوئے شہوت پرست کا الزام دھرتا ہے۔",
-        "origPage": 7
+        "idiomaticUr": "(اے معترض!) تجھے شرم آنی چاہیے کہ تو ایسی عظیم ہستی پر حقیر اور پست تہمت لگاتے ہوئے شہوت پرست کا الزام دھرتا ہے۔"
       },
       {
         "id": "p7-c8",
-        "num": 53,
+        "num": 60,
         "lines": [
           "ایں نشاں شہوتی ہست اے لئیم",
           "کز رخش رخشاں بود نورِ قدیم"
@@ -1857,12 +2054,11 @@
           }
         ],
         "idiomaticEn": "O ignoble wretch! Is this the mark of a sensualist—that from his countenance shines forth the Eternal Light of God?",
-        "idiomaticUr": "اے بدبخت! کیا یہ کسی شہوت پرست کی نشانی ہوتی ہے کہ اس کے چہرے سے خدا کا ازلی نور چمک رہا ہو؟",
-        "origPage": 7
+        "idiomaticUr": "اے بدبخت! کیا یہ کسی شہوت پرست کی نشانی ہوتی ہے کہ اس کے چہرے سے خدا کا ازلی نور چمک رہا ہو؟"
       },
       {
         "id": "p7-c9",
-        "num": 54,
+        "num": 61,
         "lines": [
           "در شبے پیدا شود روزش کند",
           "در خزاں آید دل افروزش کند"
@@ -1890,12 +2086,11 @@
           }
         ],
         "idiomaticEn": "He appears in the dead of night and turns it into radiant day; he arrives in barren autumn and transforms it into a vibrant spring!",
-        "idiomaticUr": "وہ اندھیری رات (تاریک دور) میں ظاہر ہو تو اسے روشن دن بنا دے، اور خزاں میں آئے تو اسے دلکش بہار بنا دے!",
-        "origPage": 7
+        "idiomaticUr": "وہ اندھیری رات (تاریک دور) میں ظاہر ہو تو اسے روشن دن بنا دے، اور خزاں میں آئے تو اسے دلکش بہار بنا دے!"
       },
       {
         "id": "p8-c1",
-        "num": 55,
+        "num": 62,
         "lines": [
           "اتباعش سینہ نورانی کند",
           "باخبر از یارِ پنہانی کند"
@@ -1923,12 +2118,11 @@
           }
         ],
         "idiomaticEn": "Following him illuminates the heart and grants intimate awareness of the Unseen Beloved (God).",
-        "idiomaticUr": "ان کی پیروی انسان کے سینے کو منور کر دیتی ہے، اور اسے اس پوشیدہ محبوب (خدا) سے باخبر اور آشنا کر دیتی ہے۔",
-        "origPage": 8
+        "idiomaticUr": "ان کی پیروی انسان کے سینے کو منور کر دیتی ہے، اور اسے اس پوشیدہ محبوب (خدا) سے باخبر اور آشنا کر دیتی ہے۔"
       },
       {
         "id": "p8-c2",
-        "num": 56,
+        "num": 63,
         "lines": [
           "منطقِ او از معارف پُر بود",
           "ہر بیاں او سراسر دُر بود"
@@ -1956,12 +2150,11 @@
           }
         ],
         "idiomaticEn": "His speech is brimming with divine wisdom, and every utterance of his is from end to end a pure pearl.",
-        "idiomaticUr": "ان کا کلام معرفتِ الٰہی سے لبریز ہوتا ہے، اور ان کا ہر بیان سراپا قیمتی موتی ہوتا ہے۔",
-        "origPage": 8
+        "idiomaticUr": "ان کا کلام معرفتِ الٰہی سے لبریز ہوتا ہے، اور ان کا ہر بیان سراپا قیمتی موتی ہوتا ہے۔"
       },
       {
         "id": "p8-c3",
-        "num": 57,
+        "num": 64,
         "lines": [
           "تابشِ چوں انبیاء گردد ز نور",
           "نورش افتد بر ہمہ نزدیک و دور"
@@ -1989,12 +2182,11 @@
           }
         ],
         "idiomaticEn": "A prophetic radiance emanates from his light, and his illumination falls equally upon all—both near and far.",
-        "idiomaticUr": "ان کے نور سے انبیاء جیسی تابانی پیدا ہوتی ہے، اور ان کا نور ہر نزدیک اور دور والے پر یکساں چمکتا ہے۔",
-        "origPage": 8
+        "idiomaticUr": "ان کے نور سے انبیاء جیسی تابانی پیدا ہوتی ہے، اور ان کا نور ہر نزدیک اور دور والے پر یکساں چمکتا ہے۔"
       },
       {
         "id": "p8-c4",
-        "num": 58,
+        "num": 65,
         "lines": [
           "شیرِ حق پُر ہیبت از ربِّ جلیل",
           "دشمناں پیشش چو روباہِ ذلیل"
@@ -2022,12 +2214,11 @@
           }
         ],
         "idiomaticEn": "He is the Lion of God, endowed with majesty by the Glorious Lord, before whom enemies cower like abject foxes.",
-        "idiomaticUr": "وہ ربِّ جلیل کی عطا کردہ ہیبت سے خدا کے شیر ہیں، اور ان کے سامنے دشمن ذلیل لومڑی کی مانند بے بس ہیں۔",
-        "origPage": 8
+        "idiomaticUr": "وہ ربِّ جلیل کی عطا کردہ ہیبت سے خدا کے شیر ہیں، اور ان کے سامنے دشمن ذلیل لومڑی کی مانند بے بس ہیں۔"
       },
       {
         "id": "p8-c5",
-        "num": 59,
+        "num": 66,
         "lines": [
           "ایں چنیں شیرے بود شہوت پرست؟",
           "ہوش کن اے روحِ ناچیز و پست!"
@@ -2055,8 +2246,7 @@
           }
         ],
         "idiomaticEn": "Could such a Lion of God ever be a sensualist? Come to your senses, O petty and base soul!",
-        "idiomaticUr": "کیا خدا کا ایسا عظیم شیر کبھی شہوت پرست ہو سکتا ہے؟ اے حقیر اور پست روح، ذرا ہوش سے کام لے!",
-        "origPage": 8
+        "idiomaticUr": "کیا خدا کا ایسا عظیم شیر کبھی شہوت پرست ہو سکتا ہے؟ اے حقیر اور پست روح، ذرا ہوش سے کام لے!"
       }
     ]
   }

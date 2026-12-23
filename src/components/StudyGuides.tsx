@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { CheckCircle2, Circle, BookOpen, MessageSquare, Sparkles, Image as ImageIcon, X } from 'lucide-react'
+import { CheckCircle2, Circle, BookOpen, MessageSquare, Sparkles, X } from 'lucide-react'
 import { LESSONS } from '../data/lessons'
 import { ALL_LESSON_EXERCISES } from '../data/lessonExercises'
 import { LessonExercisesPanel } from './LessonExercisesPanel'
@@ -230,46 +230,6 @@ export function StudyGuides({
                   {activeLesson.readingText.ur}
                 </p>
               )}
-            </div>
-          )}
-
-          {/* Lesson Exercise Pictures */}
-          {activeLesson.pictures && activeLesson.pictures.length > 0 && (
-            <div className="space-y-4">
-              {activeLesson.pictures.map((pic, pi) => (
-                <div key={pi} className="rounded-2xl border border-emerald-200 bg-white p-4 shadow-xs sm:p-5">
-                  <div className="mb-2 flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-emerald-800">
-                    <ImageIcon className="h-4 w-4" />
-                    {pic.titleEn}
-                  </div>
-                  {showUr && (
-                    <p className="font-ur-tight mb-2 text-sm font-semibold text-stone-700">{pic.titleUr}</p>
-                  )}
-
-                  <button
-                    type="button"
-                    onClick={() => setZoomSrc({ src: pic.src, title: pic.titleEn })}
-                    className="group relative block w-full overflow-hidden rounded-xl border border-stone-200 bg-stone-50"
-                  >
-                    <img
-                      src={pic.src}
-                      alt={pic.titleEn}
-                      loading="lazy"
-                      className="mx-auto max-h-96 w-full object-contain transition group-hover:scale-[1.01]"
-                    />
-                    <span className="absolute bottom-2 right-2 rounded-lg bg-stone-900/75 px-2 py-1 text-[10px] font-semibold text-white">
-                      Tap to zoom
-                    </span>
-                  </button>
-
-                  {showEn && pic.captionEn && (
-                    <p className="mt-2.5 text-xs text-stone-600">{pic.captionEn}</p>
-                  )}
-                  {showUr && pic.captionUr && (
-                    <p className="font-ur-tight mt-0.5 text-xs text-stone-700">{pic.captionUr}</p>
-                  )}
-                </div>
-              ))}
             </div>
           )}
 

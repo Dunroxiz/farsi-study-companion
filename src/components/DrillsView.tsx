@@ -143,8 +143,7 @@ export function DrillsView({ lang }: Props) {
     ]
     const time: McqEntry[] = [
       ...fromMcqGroup(CC_EXERCISES['cc1-l5'][0]),
-      ...fromMcqGroup(CC_EXERCISES['cc1-l5'][1]),
-      ...fromMcqGroup(CC_EXERCISES['cc1-l5'][3]),
+      ...fromMcqGroup(CC_EXERCISES['cc1-l5'][2]),
     ]
     const plurals: McqEntry[] = [
       ...MOCK_SINGULAR_PLURAL.map((x) => ({
@@ -185,7 +184,7 @@ export function DrillsView({ lang }: Props) {
       ...fromUnscGroup(CC_EXERCISES['cc1-l2'][2]),
       ...fromUnscGroup(CC_EXERCISES['cc1-l3'][2]),
       ...fromUnscGroup(CC_EXERCISES['cc1-l4'][2]),
-      ...fromUnscGroup(CC_EXERCISES['cc1-l5'][2]),
+      ...fromUnscGroup(CC_EXERCISES['cc1-l5'][1]),
       ...fromUnscGroup(CC_EXERCISES['cc1-l6'][2]),
       ...fromUnscGroup(CC_EXERCISES['cc2-l7'][2]),
     ]

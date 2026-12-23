@@ -29,7 +29,6 @@ export function StudyGuides({
   const [activeId, setActiveId] = useState<string>(initialLessonId || LESSONS[0].id)
   const [subTab, setSubTab] = useState<'guide' | 'exercises'>('guide')
   const [zoomSrc, setZoomSrc] = useState<{ src: string; title: string } | null>(null)
-  const [revealedPicQs, setRevealedPicQs] = useState<Record<string, boolean>>({})
 
   useEffect(() => {
     if (initialLessonId) {
@@ -268,39 +267,6 @@ export function StudyGuides({
                   )}
                   {showUr && pic.captionUr && (
                     <p className="font-ur-tight mt-0.5 text-xs text-stone-700">{pic.captionUr}</p>
-                  )}
-
-                  {pic.exercises && pic.exercises.length > 0 && (
-                    <div className="mt-3 space-y-2 border-t border-stone-100 pt-3">
-                      <p className="text-[11px] font-bold uppercase tracking-wide text-amber-800">
-                        Picture Exercise Practice (Tap to Reveal Answer)
-                      </p>
-                      {pic.exercises.map((ex, ei) => {
-                        const key = `${activeLesson.id}-${pi}-${ei}`
-                        const shown = !!revealedPicQs[key]
-                        return (
-                          <div key={ei} className="rounded-xl border border-stone-200/80 bg-stone-50/70 p-3">
-                            <p className="font-fa text-base font-medium text-stone-900">{ex.qFa}</p>
-                            <button
-                              type="button"
-                              onClick={() =>
-                                setRevealedPicQs((prev) => ({ ...prev, [key]: !prev[key] }))
-                              }
-                              className="mt-1 text-xs font-semibold text-emerald-800 underline underline-offset-2"
-                            >
-                              {shown ? 'Hide Answer' : 'Show Answer'}
-                            </button>
-                            {shown && (
-                              <div className="mt-2 rounded-lg bg-emerald-50 p-2.5">
-                                <p className="font-fa text-base font-bold text-emerald-900">{ex.aFa}</p>
-                                {showEn && <p className="mt-0.5 text-xs text-stone-700">{ex.en}</p>}
-                                {showUr && <p className="font-ur-tight text-xs text-stone-800">{ex.ur}</p>}
-                              </div>
-                            )}
-                          </div>
-                        )
-                      })}
-                    </div>
                   )}
                 </div>
               ))}

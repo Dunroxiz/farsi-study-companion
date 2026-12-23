@@ -329,6 +329,7 @@ export function MockExamView({ lang, progress, onToggleMockSection }: Props) {
           </div>
 
           <LessonExercisesPanel
+            key={selectedExtra.id}
             lessonId={selectedExtra.id}
             groups={selectedExtra.sections}
             lang={lang}

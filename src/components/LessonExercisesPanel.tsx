@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { CheckCircle2, XCircle, Trash2 } from 'lucide-react'
+import { CheckCircle2, XCircle, Trash2, Eye, EyeOff } from 'lucide-react'
 import { CORE_VERBS } from '../data/verbsAndDrills'
 import { UnscrambleBoard } from './UnscrambleBoard'
 import type { LangMode, LessonExerciseGroup } from '../types'
@@ -82,6 +82,25 @@ function loadAll(): Record<string, LessonSaved> {
   }
 }
 
+function getGroupRevealKeys(g: LessonExerciseGroup): string[] {
+  if (g.kind === 'mcq' && g.mcqItems) {
+    return g.mcqItems.map((it) => `${g.id}-${it.id}`)
+  }
+  if (g.kind === 'unscramble' && g.unscrambleItems) {
+    return g.unscrambleItems.map((it) => `${g.id}-${it.id}`)
+  }
+  if (g.kind === 'written' && g.writtenItems) {
+    return g.writtenItems.map((it) => `${g.id}-${it.id}`)
+  }
+  if (g.kind === 'conjugate' && g.conjugateInfinitives) {
+    return g.conjugateInfinitives
+      .map((inf) => CORE_VERBS.find((x) => x.infinitive === inf))
+      .filter((v): v is NonNullable<typeof v> => !!v)
+      .map((v) => `${g.id}-${v.id}`)
+  }
+  return []
+}
+
 export function LessonExercisesPanel({ lessonId, groups, lang, onZoomImage }: Props) {
   const showEn = lang === 'en' || lang === 'both'
   const showUr = lang === 'ur' || lang === 'both'
@@ -134,6 +153,17 @@ export function LessonExercisesPanel({ lessonId, groups, lang, onZoomImage }: Pr
     return { correct, answered, total }
   }, [groups, saved])
 
+  const allRevealKeys = useMemo(() => groups.flatMap(getGroupRevealKeys), [groups])
+  const allLessonShown = allRevealKeys.length > 0 && allRevealKeys.every((k) => !!revealed[k])
+
+  const setKeysRevealed = (keys: string[], show: boolean) => {
+    setRevealed((prev) => {
+      const next = { ...prev }
+      for (const k of keys) next[k] = show
+      return next
+    })
+  }
+
   const resetLesson = () => {
     if (window.confirm('Clear all saved exercise answers for this lesson?')) {
       setStore((all) => {
@@ -160,23 +190,50 @@ export function LessonExercisesPanel({ lessonId, groups, lang, onZoomImage }: Pr
             Every choice and typed answer stays saved after refresh or deploy.
           </p>
         </div>
-        <button
-          type="button"
-          onClick={resetLesson}
-          className="inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-rose-700 hover:bg-rose-50"
-        >
-          <Trash2 className="h-3.5 w-3.5" /> Reset Lesson
-        </button>
+        <div className="flex flex-wrap items-center gap-2">
+          {allRevealKeys.length > 0 && (
+            <button
+              type="button"
+              onClick={() => setKeysRevealed(allRevealKeys, !allLessonShown)}
+              className="inline-flex items-center gap-1 rounded-lg border border-emerald-300 bg-white px-2.5 py-1.5 text-xs font-semibold text-emerald-800 hover:bg-emerald-100/70"
+            >
+              {allLessonShown ? <EyeOff className="h-3.5 w-3.5" /> : <Eye className="h-3.5 w-3.5" />}
+              {allLessonShown ? 'Hide All Answers' : 'Show All Answers'}
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={resetLesson}
+            className="inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-rose-700 hover:bg-rose-50"
+          >
+            <Trash2 className="h-3.5 w-3.5" /> Reset Lesson
+          </button>
+        </div>
       </div>
 
-      {groups.map((g) => (
+      {groups.map((g) => {
+        const groupKeys = getGroupRevealKeys(g)
+        const allGroupShown = groupKeys.length > 0 && groupKeys.every((k) => !!revealed[k])
+        return (
         <section key={g.id} className="rounded-2xl border border-stone-200 bg-white p-4 shadow-xs sm:p-5">
-          <div className="mb-3 flex flex-wrap items-baseline gap-2">
-            <span className="font-fa rounded-lg bg-emerald-900 px-2.5 py-0.5 text-xs font-bold text-amber-300">
-              {g.letter}
-            </span>
-            <h4 className="text-base font-bold text-stone-900">{g.titleEn}</h4>
-            {showUr && <span className="font-ur-tight text-xs text-emerald-800">{g.titleUr}</span>}
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex flex-wrap items-baseline gap-2">
+              <span className="font-fa rounded-lg bg-emerald-900 px-2.5 py-0.5 text-xs font-bold text-amber-300">
+                {g.letter}
+              </span>
+              <h4 className="text-base font-bold text-stone-900">{g.titleEn}</h4>
+              {showUr && <span className="font-ur-tight text-xs text-emerald-800">{g.titleUr}</span>}
+            </div>
+            {groupKeys.length > 0 && (
+              <button
+                type="button"
+                onClick={() => setKeysRevealed(groupKeys, !allGroupShown)}
+                className="inline-flex items-center gap-1 rounded-lg border border-stone-200 bg-stone-50 px-2.5 py-1 text-xs font-semibold text-emerald-800 transition hover:border-emerald-300 hover:bg-emerald-50"
+              >
+                {allGroupShown ? <EyeOff className="h-3.5 w-3.5" /> : <Eye className="h-3.5 w-3.5" />}
+                {allGroupShown ? 'Hide Answers' : 'Show Answers'}
+              </button>
+            )}
           </div>
 
           {/* Optional Reference Image */}
@@ -232,7 +289,7 @@ export function LessonExercisesPanel({ lessonId, groups, lang, onZoomImage }: Pr
               {g.mcqItems.map((it) => {
                 const k = `${g.id}-${it.id}`
                 const picked = saved.mcq[k]
-                const showFb = !!picked
+                const showFb = !!picked || !!revealed[k]
                 return (
                   <div key={k} className="rounded-xl border border-stone-100 bg-stone-50/60 p-3">
                     <p className="font-fa text-base font-semibold text-stone-900">
@@ -282,6 +339,7 @@ export function LessonExercisesPanel({ lessonId, groups, lang, onZoomImage }: Pr
                 const built = saved.unscramble[k] || []
                 const complete = built.length === it.words.length
                 const right = built.join(' ') === it.answer
+                const showAnswer = complete || !!revealed[k]
                 return (
                   <div key={k} className="rounded-xl border border-stone-100 bg-stone-50/60 p-3">
                     <p className="text-xs font-semibold text-stone-500">Sentence {it.id}</p>
@@ -299,9 +357,9 @@ export function LessonExercisesPanel({ lessonId, groups, lang, onZoomImage }: Pr
                       showClear
                       resetKey={k}
                     />
-                    {complete && (
-                      <div className={`mt-2 rounded-lg p-2 text-xs ${right ? 'bg-emerald-50 text-emerald-900' : 'bg-rose-50 text-rose-900'}`}>
-                        <strong>{right ? 'Correct!' : 'Correct order:'}</strong>{' '}
+                    {showAnswer && (
+                      <div className={`mt-2 rounded-lg p-2 text-xs ${complete && !right ? 'bg-rose-50 text-rose-900' : 'bg-emerald-50 text-emerald-900'}`}>
+                        <strong>{complete ? (right ? 'Correct!' : 'Correct order:') : 'Answer:'}</strong>{' '}
                         <span className="font-fa text-sm font-bold">{it.answer}</span>
                         {showEn && <div>{it.en}</div>}
                         {showUr && <div className="font-ur-tight">{it.ur}</div>}
@@ -424,7 +482,8 @@ export function LessonExercisesPanel({ lessonId, groups, lang, onZoomImage }: Pr
             </div>
           )}
         </section>
-      ))}
+        )
+      })}
     </div>
   )
 }

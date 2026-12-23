@@ -551,9 +551,9 @@
   {
     "id": "poem-2",
     "pageNum": 2,
-    "shortLabel": "Poem 2 · Na'at & Munajat",
-    "titleEn": "Poem 2 — Na'at & Supplication: Praise of the Prophet ﷺ (Couplets 16–45)",
-    "titleUr": "نظم ۲ — نعت و مناجات: در دلم جوشد ثنائے سرورے (اشعار ۱۶–۴۵)",
+    "shortLabel": "Poem 2 · Na'at",
+    "titleEn": "Poem 2 — Na'at (Couplets 16–45)",
+    "titleUr": "نظم ۲ — نعت: در دلم جوشد ثنائے سرورے (اشعار ۱۶–۴۵)",
     "couplets": [
       {
         "id": "p2-c1",
@@ -1145,14 +1145,14 @@
         "id": "p4-c1",
         "num": 34,
         "lines": [
-          "ختم شدہ بر نفسِ پاکش ہر کمال",
+          "ختم شد بر نفسِ پاکش ہر کمال",
           "لاجرم شد ختمِ ہر پیغمبرے"
         ],
         "words": [
           {
-            "fa": "ختم شدہ",
-            "en": "Reached its culmination / completion",
-            "ur": "ختم (مکمل) ہو گیا"
+            "fa": "ختم شد",
+            "en": "Was completed / culminated",
+            "ur": "مکمل ہوا / اپنے کمال کو پہنچ کر اختتام پذیر ہوا"
           },
           {
             "fa": "بر نفسِ پاکش",
@@ -1175,8 +1175,8 @@
             "ur": "وہ ہر پیغمبر کے خاتم (آخری اور سب سے کامل نبی) قرار پائے"
           }
         ],
-        "idiomaticEn": "Every spiritual perfection culminated in his pure being; thus, he rightfully became the Seal of all Prophets.",
-        "idiomaticUr": "ان کی ذاتِ پاک پر ہر قسم کا کمال مکمل ہو گیا، اسی لیے وہ تمام پیغمبروں کے خاتم (خاتم النبیین) قرار پائے۔"
+        "idiomaticEn": "Every perfection culminated upon his pure soul; therefore, he inevitably became the Seal of all Prophets.",
+        "idiomaticUr": "ان کی ذاتِ اقدس پر ہر طرح کا کمال مکمل ہو گیا، اسی لیے وہ تمام پیغمبروں کے خاتم (خاتم النبیین) قرار پائے۔"
       },
       {
         "id": "p4-c2",
@@ -1380,7 +1380,7 @@
         "num": 41,
         "lines": [
           "اے خداوندم بخیلِ انبیاء",
-          "کش فرستادی بفضل و فرّے"
+          "کش فرستادی بہ فضل اَو فرّے"
         ],
         "words": [
           {
@@ -1399,84 +1399,99 @@
             "ur": "جنہیں تو نے بھیجا"
           },
           {
-            "fa": "بفضل و فرّے",
-            "en": "With Your grace and spiritual splendor",
-            "ur": "اپنے فضل اور شان و شوکت کے ساتھ"
+            "fa": "بہ فضل اَو فرّے",
+            "en": "With grace and (spiritual) splendor",
+            "ur": "فضل اور شان (و شوکت) کے ساتھ"
           }
         ],
-        "idiomaticEn": "O my Lord! By the noble company of prophets whom You sent into the world with grace and majesty—",
-        "idiomaticUr": "اے میرے خداوند! انبیاء کی اس مقدس جماعت کے واسطے سے جنہیں تو نے اپنے فضل اور شان و شوکت کے ساتھ بھیجا۔"
+        "idiomaticEn": "O my Lord! By the noble company of prophets whom You sent forth with grace and majesty—",
+        "idiomaticUr": "اے میرے خداوند! انبیاء کی اس مقدس جماعت کے واسطے سے جنہیں تو نے اپنے فضل اور شان و شوکت کے ساتھ مبعوث فرمایا۔"
       },
       {
         "id": "p5-c3",
         "num": 42,
         "lines": [
           "معرفت ہم دہ چو بخشیدی دلم",
-          "مے بدہ زاں ساں کہ دادی صفدرے"
+          "مے بدہ زاں ساں کہ دادی ساغرے"
         ],
         "words": [
           {
             "fa": "معرفت ہم دہ",
-            "en": "Grant me Divine gnosis (intimate knowledge) as well",
-            "ur": "مجھے اپنی معرفت (پہچان) بھی عطا کر"
+            "en": "Grant me Divine gnosis (intimate knowledge of You) as well",
+            "ur": "(مجھے) اپنی معرفت اور پہچان بھی عطا کر"
           },
           {
             "fa": "چو بخشیدی دلم",
             "en": "Just as You have bestowed upon me a heart",
-            "ur": "جیسے تو نے مجھے دل عطا فرمایا ہے"
+            "ur": "جس طرح تو نے مجھے دل بخشا (عطا کیا) ہے"
           },
           {
-            "fa": "مے بدہ زاں ساں",
-            "en": "Bestow it in the very manner",
-            "ur": "اور اس طرح عطا کر"
+            "fa": "مے بدہ",
+            "en": "Pour / bestow the spiritual wine",
+            "ur": "شراب عطا فرما"
           },
           {
-            "fa": "کہ دادی صفدرے",
-            "en": "That You granted to Safdar (Ali, the Lion who cleaves battle-ranks)",
-            "ur": "جیسا کہ تو نے صفدر (حضرت علیؓ / اللہ کے شیر) کو عطا فرمایا"
+            "fa": "زاں ساں",
+            "en": "In the very same manner / measure",
+            "ur": "اسی طرح / اس انداز سے"
+          },
+          {
+            "fa": "کہ دادی ساغرے",
+            "en": "As You granted a cup/goblet",
+            "ur": "جس طرح تو نے ایک پیالہ عطا فرمایا"
           }
         ],
-        "idiomaticEn": "Grant me Divine recognition just as You granted me a heart—bestow it upon me in the same measure You granted to Safdar (Hazrat Ali).",
-        "idiomaticUr": "جس طرح تو نے مجھے دل عطا فرمایا ہے، اسی طرح مجھے اپنی معرفت بھی عطا کر، اور ویسی معرفت عطا کر جیسی تو نے صفدر (حضرت علیؓ) کو عطا کی تھی۔"
+        "idiomaticEn": "Just as You have bestowed upon me a heart, grant me Divine gnosis too—and pour out that spiritual wine in the very manner You bestow a full goblet.",
+        "idiomaticUr": "جس طرح تو نے مجھے دل عطا فرمایا ہے، اسی طرح مجھے اپنی معرفت بھی عطا کر؛ اور معرفت کی وہ شراب اس انداز سے پلا جس طرح تو نے (اپنے خاص بندوں کو یا مجھے) جامِ عشق عطا فرمایا ہے۔"
       },
       {
         "id": "p5-c4",
         "num": 43,
         "lines": [
           "اے خداوندم بنامِ مصطفیٰ",
-          "مے شدی در ہر مقامے ناصرے"
+          "کِش شدی در ہر مقامے ناصرے"
         ],
         "words": [
           {
             "fa": "اے خداوندم",
-            "en": "O my Lord",
-            "ur": "اے میرے خداوند"
+            "en": "O my Lord and Master",
+            "ur": "اے میرے مالک و پروردگار"
           },
           {
             "fa": "بنامِ مصطفیٰ",
-            "en": "For the sake of the name of Mustafa (ﷺ)",
-            "ur": "حضرت محمد مصطفیٰ ﷺ کے نام کے طفیل"
+            "en": "By the name / for the sake of Mustafa ﷺ",
+            "ur": "حضرت محمد مصطفیٰ ﷺ کے نام کے طفیل / نام سے"
           },
           {
-            "fa": "مے شدی",
-            "en": "Be / become",
-            "ur": "تو ہو جا (یا تو ہوتا ہے)"
+            "fa": "کِش",
+            "en": "That for him",
+            "ur": "کہ اس (ان ﷺ) کے لیے (کہ + اش)"
           },
           {
-            "fa": "در ہر مقامے ناصرے",
-            "en": "My Helper at every station and juncture",
-            "ur": "ہر مقام پر میرا مددگار"
+            "fa": "شدی",
+            "en": "You became",
+            "ur": "تو ہو گیا / بنا"
+          },
+          {
+            "fa": "در ہر مقامے",
+            "en": "At every station and juncture",
+            "ur": "ہر مقام اور ہر مرحلے پر"
+          },
+          {
+            "fa": "ناصرے",
+            "en": "A Helper",
+            "ur": "مددگار"
           }
         ],
-        "idiomaticEn": "O my Lord! For the sake of Mustafa (ﷺ), be my Helper and Defender at every station of life.",
-        "idiomaticUr": "اے میرے رب! حضرت مصطفیٰ ﷺ کے نام کے طفیل ہر مقام اور ہر مرحلے پر میرا مددگار بن جا۔"
+        "idiomaticEn": "O my Lord! By the name of Mustafa ﷺ, for whom You became a Helper at every station.",
+        "idiomaticUr": "اے میرے خداوند! حضرت مصطفیٰ ﷺ کے نام کے طفیل، جن کا تو ہر مقام پر مددگار بنا۔"
       },
       {
         "id": "p5-c5",
         "num": 44,
         "lines": [
           "دستِ من گیر از رہِ لطف و کرم",
-          "در رہم باش یار و یاورے"
+          "در مُہمَّم باش یار و یاورے"
         ],
         "words": [
           {
@@ -1487,21 +1502,26 @@
           {
             "fa": "از رہِ لطف و کرم",
             "en": "Out of Your kindness and generosity",
-            "ur": "اپنے لطف و کرم کی راہ سے"
+            "ur": "اپنے لطف و کرم کی راہ سے (یعنی مہربانی اور کرم نوازی سے)"
           },
           {
-            "fa": "در رہم باش",
-            "en": "Be along my path",
-            "ur": "میرے راستے (سفرِ حیات) میں بن جا"
+            "fa": "در مُہمَّم",
+            "en": "In my important / difficult task (or affair)",
+            "ur": "میرے اہم / مشکل کام (یا مہم) میں"
+          },
+          {
+            "fa": "باش",
+            "en": "Be / become",
+            "ur": "ہو جا / بن جا"
           },
           {
             "fa": "یار و یاورے",
-            "en": "A faithful Friend and Supporter",
-            "ur": "میرا دوست اور مددگار"
+            "en": "A Friend and Helper",
+            "ur": "ایک دوست اور مددگار"
           }
         ],
-        "idiomaticEn": "Take my hand out of Your pure grace and generosity, and be my Friend and Supporter throughout my journey.",
-        "idiomaticUr": "اپنے لطف و کرم سے میرا ہاتھ تھام لے، اور زندگی کے اس سفر میں میرا دوست اور مددگار بن جا۔"
+        "idiomaticEn": "Take my hand out of Your grace and generosity, and be my Friend and Helper in my important and difficult affairs.",
+        "idiomaticUr": "اپنے لطف و کرم سے میرا ہاتھ تھام لے، اور میرے ہر اہم و مشکل کام میں میرا دوست اور مددگار بن جا۔"
       },
       {
         "id": "p5-c6",
@@ -1540,8 +1560,8 @@
   {
     "id": "poem-3",
     "pageNum": 3,
-    "shortLabel": "Poem 3 · Yearning",
-    "titleEn": "Poem 3 — Yearning for Humanity (Couplets 46–48)",
+    "shortLabel": "Poem 3 · Compassion for Mankind",
+    "titleEn": "Poem 3 — Compassion for Mankind (Couplets 46–48)",
     "titleUr": "نظم ۳ — دردِ دل برائے طالبانِ حق: بدل دردے کہ دارم (اشعار ۴۶–۴۸)",
     "couplets": [
       {
@@ -1651,8 +1671,8 @@
     "id": "poem-4",
     "pageNum": 4,
     "shortLabel": "Poem 4 · Munajat",
-    "titleEn": "Poem 4 — Munajat: Supplication (Couplets 49–52)",
-    "titleUr": "نظم ۴ — مناجات: اے خدا اے چارہٗ آزارِ ما (اشعار ۴۹–۵۲)",
+    "titleEn": "Poem 4 — Munajat (Couplets 49–66)",
+    "titleUr": "نظم ۴ — مناجات: اے خدا اے چارہٗ آزارِ ما (اشعار ۴۹–۶۶)",
     "couplets": [
       {
         "id": "p6-c4",
@@ -1754,74 +1774,80 @@
         "id": "p6-c7",
         "num": 52,
         "lines": [
-          "حافظِ مائی از جود و کرم",
+          "حافظِ و ستّاری، از جود و کرم",
           "بیکساں را یاری از لطفِ اتم"
         ],
         "words": [
           {
-            "fa": "حافظِ مائی",
-            "en": "You are our Protector",
-            "ur": "تو ہی ہمارا محافظ ہے"
+            "fa": "حافظِ",
+            "en": "Protector",
+            "ur": "حفاظت کرنے والا"
+          },
+          {
+            "fa": "و ستّاری",
+            "en": "And You are the Concealer (of faults)",
+            "ur": "اور تو عیبوں کو چھپانے والا (پردہ پوش) ہے"
           },
           {
             "fa": "از جود و کرم",
-            "en": "Through Your bounty and generosity",
+            "en": "Out of generosity and grace",
             "ur": "اپنی سخاوت اور کرم نوازی سے"
           },
           {
-            "fa": "بیکساں را یاری",
-            "en": "You are the Helper of the helpless",
-            "ur": "بے سہارا لوگوں کا مددگار ہے"
+            "fa": "بیکساں را",
+            "en": "For the helpless",
+            "ur": "بے سہارا لوگوں کا"
+          },
+          {
+            "fa": "یاری",
+            "en": "You are a Friend / Helper",
+            "ur": "تو دوست / مددگار ہے"
           },
           {
             "fa": "از لطفِ اتم",
-            "en": "Through Your most perfect kindness",
+            "en": "Out of Your most perfect kindness",
             "ur": "اپنے کامل ترین لطف و مہربانی سے"
           }
         ],
-        "idiomaticEn": "You are our Protector by Your bounty and grace, and the Helper of the helpless through Your consummate kindness.",
-        "idiomaticUr": "تو اپنی سخاوت اور کرم سے ہمارا محافظ ہے، اور اپنے کامل لطف و رحم سے بے سہارا لوگوں کا مددگار ہے۔"
-      }
-    ]
-  },
-  {
-    "id": "poem-5",
-    "pageNum": 5,
-    "shortLabel": "Poem 5 · Na'at (Short)",
-    "titleEn": "Poem 5 — Na'at: Devotion & Beauty (Couplets 53–54)",
-    "titleUr": "نظم ۵ — نعتِ رسولِ مقبول ﷺ: حُسن و خُلق و دلبری بر تو تمام (اشعار ۵۳–۵۴)",
-    "couplets": [
+        "idiomaticEn": "You are the Protector and Concealer of faults through Your bounty and grace, and the Helper of the helpless through Your consummate kindness.",
+        "idiomaticUr": "تو اپنی سخاوت اور کرم سے محافظ اور عیبوں کا پردہ پوش ہے، اور اپنے کامل ترین لطف سے بے سہارا لوگوں کا مددگار ہے۔"
+      },
       {
         "id": "p7-c1",
         "num": 53,
         "lines": [
           "حُسن و خُلق و دلبری بر تو تمام",
-          "صحبے بعد از لقائے تو حرام"
+          "صحبتے بعد از لقائے تو حرام"
         ],
         "words": [
           {
             "fa": "حُسن و خُلق و دلبری",
-            "en": "Beauty, noble character, and captivation of hearts",
+            "en": "Beauty, noble character, and charm",
             "ur": "خوبصورتی، اخلاق اور دل موہ لینے کی ادا"
           },
           {
             "fa": "بر تو تمام",
-            "en": "Have reached perfection in you (ﷺ)",
-            "ur": "آپ (ﷺ) پر مکمل ہو گئی ہے"
+            "en": "Are perfected upon you ﷺ",
+            "ur": "آپ ﷺ پر مکمل ہو گئی ہے"
           },
           {
-            "fa": "صحبے",
-            "en": "Any other companionship",
+            "fa": "صحبتے",
+            "en": "Any (other) companionship",
             "ur": "کسی اور کی صحبت / دوستی"
           },
           {
-            "fa": "بعد از لقائے تو حرام",
-            "en": "Is forbidden/unthinkable after beholding you",
-            "ur": "آپ کے دیدار (لقاء) کے بعد حرام ہے"
+            "fa": "بعد از لقائے تو",
+            "en": "After beholding / meeting you",
+            "ur": "آپ کے دیدار (ملاقات) کے بعد"
+          },
+          {
+            "fa": "حرام",
+            "en": "Is forbidden / unthinkable",
+            "ur": "حرام / ناگوار"
           }
         ],
-        "idiomaticEn": "Beauty, sublime character, and charm have reached perfection in you (ﷺ); after beholding you, any other companionship is unthinkable.",
-        "idiomaticUr": "حسن، اخلاق اور دلبری آپ (ﷺ) کی ذات پر مکمل ہو چکی ہے؛ آپ کے دیدار کے بعد اب کسی اور کی صحبت گوارا نہیں۔"
+        "idiomaticEn": "Beauty, noble character, and charm have reached perfection in you ﷺ; after beholding you, any other companionship is unthinkable.",
+        "idiomaticUr": "حسن، اخلاق اور دلبری آپ ﷺ کی ذات پر مکمل ہو چکی ہے؛ آپ کے دیدار کے بعد اب کسی اور کی صحبت حرام (ناگوار) ہے۔"
       },
       {
         "id": "p7-c2",
@@ -1854,22 +1880,13 @@
         ],
         "idiomaticEn": "Truly wise is the one who is intoxicated with love for you (ﷺ), and he becomes the candle of the gathering who acts as your devoted moth.",
         "idiomaticUr": "حقیقی عقلمند وہی ہے جو آپ (ﷺ) کی محبت میں دیوانہ ہے، اور محفل کی شمع وہی ہے جو آپ کا پروانہ ہے۔"
-      }
-    ]
-  },
-  {
-    "id": "poem-6",
-    "pageNum": 6,
-    "shortLabel": "Poem 6 · Vindication",
-    "titleEn": "Poem 6 — Na'at & Vindication of the Holy Prophet ﷺ (Couplets 55–66)",
-    "titleUr": "نظم ۶ — نعت و دفاعِ شانِ نبوت: آں شہِ عالم کہ نامش مصطفیٰ (اشعار ۵۵–۶۶)",
-    "couplets": [
+      },
       {
         "id": "p7-c3",
         "num": 55,
         "lines": [
           "آں شہِ عالم کہ نامش مصطفیٰ",
-          "رہبرِ عشّاقِ حق شمسُ الضّحیٰ"
+          "سَیّدِ عشّاقِ حق شمسُ الضّحیٰ"
         ],
         "words": [
           {
@@ -1879,22 +1896,22 @@
           },
           {
             "fa": "کہ نامش مصطفیٰ",
-            "en": "Whose name is Mustafa (the Chosen One, ﷺ)",
+            "en": "Whose name is Mustafa ﷺ",
             "ur": "جن کا نام مصطفیٰ ﷺ ہے"
           },
           {
-            "fa": "رہبرِ عشّاقِ حق",
-            "en": "The Guide of the lovers of God",
-            "ur": "وہ حق کے عاشقوں کے رہنما ہیں"
+            "fa": "سَیّدِ عشّاقِ حق",
+            "en": "The Leader / Chief of the lovers of God",
+            "ur": "حق (اللہ) کے عاشقوں کے سردار"
           },
           {
             "fa": "شمسُ الضّحیٰ",
             "en": "The radiant Sun of the forenoon",
-            "ur": "اور چاشت (دن) کے روشن سورج ہیں"
+            "ur": "چاشت (دن) کے روشن سورج"
           }
         ],
-        "idiomaticEn": "That Monarch of the universe whose name is Mustafa (ﷺ)—he is the Guide of the lovers of God and the radiant Sun of the morning.",
-        "idiomaticUr": "وہ کائنات کے بادشاہ جن کا نام مصطفیٰ (ﷺ) ہے، وہ خدا کے عاشقوں کے رہبر اور چاشت کے روشن سورج ہیں۔"
+        "idiomaticEn": "That Monarch of the universe whose name is Mustafa ﷺ—the Chief of the lovers of God and the radiant Sun of the forenoon.",
+        "idiomaticUr": "وہ کائنات کے بادشاہ جن کا نام مصطفیٰ ﷺ ہے، وہ خدا کے عاشقوں کے سردار اور چاشت کے روشن سورج ہیں۔"
       },
       {
         "id": "p7-c4",
@@ -1996,33 +2013,38 @@
         "id": "p7-c7",
         "num": 59,
         "lines": [
-          "شرمت آید کے بننگِ ناچیز و پست",
-          "مے نہی نامِ یکے شہوت پرست"
+          "شرمت آید اَے سگِ ناچیز و پَست",
+          "مے نہی نامِ یلاں شَہوت پرست"
         ],
         "words": [
           {
             "fa": "شرمت آید",
-            "en": "Shame on you (addressing the critic)",
-            "ur": "تجھے شرم آنی چاہیے (مخاطب: معترض)"
+            "en": "Shame on you",
+            "ur": "تجھے شرم آنی چاہیے"
           },
           {
-            "fa": "کے بننگِ ناچیز و پست",
-            "en": "That with a vile and base slander",
-            "ur": "کہ ایک حقیر اور پست تہمت / عیب کے ساتھ"
+            "fa": "اَے سگِ ناچیز و پَست",
+            "en": "O insignificant and base dog",
+            "ur": "اے حقیر اور پست کتے"
           },
           {
-            "fa": "مے نہی نامِ",
-            "en": "You dare label him",
-            "ur": "تو نام رکھتا ہے"
+            "fa": "مے نہی",
+            "en": "You bestow / assign",
+            "ur": "تو رکھتا ہے / لگاتا ہے"
           },
           {
-            "fa": "یکے شہوت پرست",
-            "en": "As a sensualist / slave to desire (God forbid)",
-            "ur": "کسی شہوت پرست کا (معاذ اللہ)"
+            "fa": "نامِ یلاں",
+            "en": "The name of valiant heroes / champions",
+            "ur": "بہادروں / پہلوانوں کا نام (جمع ہے یَل کی)"
+          },
+          {
+            "fa": "شَہوت پرست",
+            "en": "A sensualist / slave to desire",
+            "ur": "شہوت پرست (نفس کی پیروی کرنے والا)"
           }
         ],
-        "idiomaticEn": "Shame on you (O critic!) that with a vile and base slander you dare label such a noble soul a sensualist!",
-        "idiomaticUr": "(اے معترض!) تجھے شرم آنی چاہیے کہ تو ایسی عظیم ہستی پر حقیر اور پست تہمت لگاتے ہوئے شہوت پرست کا الزام دھرتا ہے۔"
+        "idiomaticEn": "Shame on you, O petty and base dog, that you dare label valiant champions as sensualists!",
+        "idiomaticUr": "اے حقیر اور پست کتے! تجھے شرم آنی چاہیے کہ تو عظیم بہادروں کا نام شہوت پرست رکھتا ہے۔"
       },
       {
         "id": "p7-c8",
@@ -2156,33 +2178,48 @@
         "id": "p8-c3",
         "num": 64,
         "lines": [
-          "تابشِ چوں انبیاء گردد ز نور",
+          "تابِعشِ چوں انبیاء گردد ز نور",
           "نورش افتد بر ہمہ نزدیک و دور"
         ],
         "words": [
           {
-            "fa": "تابشِ چوں انبیاء",
-            "en": "A radiance like that of the prophets",
-            "ur": "انبیاء جیسی چمک دمک"
+            "fa": "تابِعشِ",
+            "en": "His follower",
+            "ur": "ان کا پیروکار"
           },
           {
-            "fa": "گردد ز نور",
-            "en": "Emerges from his spiritual light",
-            "ur": "ان کے نور سے پیدا ہوتی ہے"
+            "fa": "چوں انبیاء",
+            "en": "Like the prophets",
+            "ur": "انبیاء کی طرح"
+          },
+          {
+            "fa": "گردد",
+            "en": "Becomes",
+            "ur": "ہو جاتا ہے"
+          },
+          {
+            "fa": "ز نور",
+            "en": "From / through light",
+            "ur": "نور کی وجہ سے / نور سے"
           },
           {
             "fa": "نورش افتد",
-            "en": "His light shines upon",
+            "en": "His light falls / shines",
             "ur": "ان کا نور پڑتا ہے"
           },
           {
-            "fa": "بر ہمہ نزدیک و دور",
-            "en": "Everyone, both near and far",
-            "ur": "ہر نزدیک اور دور رہنے والے پر"
+            "fa": "بر ہمہ",
+            "en": "Upon all",
+            "ur": "ہر ایک پر"
+          },
+          {
+            "fa": "نزدیک و دور",
+            "en": "Near and far",
+            "ur": "نزدیک اور دور (رہنے والے)"
           }
         ],
-        "idiomaticEn": "A prophetic radiance emanates from his light, and his illumination falls equally upon all—both near and far.",
-        "idiomaticUr": "ان کے نور سے انبیاء جیسی تابانی پیدا ہوتی ہے، اور ان کا نور ہر نزدیک اور دور والے پر یکساں چمکتا ہے۔"
+        "idiomaticEn": "His follower becomes like the prophets through light, and his radiance shines upon everyone, near and far.",
+        "idiomaticUr": "ان کا پیروکار ان کے نور کی برکت سے انبیاء کی مانند ہو جاتا ہے، اور ان کا نور نزدیک و دور ہر ایک پر پڑتا ہے۔"
       },
       {
         "id": "p8-c4",
@@ -2221,32 +2258,37 @@
         "num": 66,
         "lines": [
           "ایں چنیں شیرے بود شہوت پرست؟",
-          "ہوش کن اے روحِ ناچیز و پست!"
+          "ہوش کن اے رُوبہے ناچیز و پَست!"
         ],
         "words": [
           {
             "fa": "ایں چنیں شیرے",
-            "en": "Could such a mighty Lion (of God)",
-            "ur": "کیا ایسا (خدا کا) شیر"
+            "en": "Could such a lion",
+            "ur": "کیا ایسا شیر"
           },
           {
             "fa": "بود شہوت پرست؟",
-            "en": "Ever be a slave to carnal desire?",
+            "en": "Be a sensualist / slave to desire?",
             "ur": "شہوت پرست ہو سکتا ہے؟"
           },
           {
             "fa": "ہوش کن",
             "en": "Come to your senses!",
-            "ur": "ہوش کے ناخن لے / عقل سے کام لے"
+            "ur": "ہوش کر / عقل سے کام لے"
           },
           {
-            "fa": "اے روحِ ناچیز و پست!",
-            "en": "O insignificant and base soul!",
-            "ur": "اے حقیر اور پست روح!"
+            "fa": "اے رُوبہے",
+            "en": "O fox",
+            "ur": "اے لومڑی"
+          },
+          {
+            "fa": "ناچیز و پَست",
+            "en": "Insignificant and base",
+            "ur": "حقیر اور پست"
           }
         ],
-        "idiomaticEn": "Could such a Lion of God ever be a sensualist? Come to your senses, O petty and base soul!",
-        "idiomaticUr": "کیا خدا کا ایسا عظیم شیر کبھی شہوت پرست ہو سکتا ہے؟ اے حقیر اور پست روح، ذرا ہوش سے کام لے!"
+        "idiomaticEn": "Could such a lion ever be a sensualist? Come to your senses, O petty and base fox!",
+        "idiomaticUr": "کیا ایسا شیر شہوت پرست ہو سکتا ہے؟ اے حقیر اور پست لومڑی، ذرا ہوش سے کام لے!"
       }
     ]
   }

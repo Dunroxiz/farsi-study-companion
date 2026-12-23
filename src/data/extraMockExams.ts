@@ -61,18 +61,20 @@ const COUPLET_WRITTEN_GROUP: LessonExerciseGroup = {
   titleEn: 'Translate 4 Key Couplets (EN or UR)',
   titleUr: '۴ اہم اشعار کا مفہوم لکھیں',
   kind: 'written',
-  writtenItems: [0, 1, 2, 5].map((pi, idx) => {
-    const c = COUPLETS[pi].couplets[0]
-    return {
-      id: String(idx + 1),
-      prompt: c.lines.join('  /  '),
-      promptSub: COUPLETS[pi].titleEn,
-      modelFa: c.idiomaticUr,
-      modelEn: c.idiomaticEn,
-      placeholder: 'Write the English or Urdu meaning of this couplet...',
-      rtl: false,
-    }
-  }),
+  writtenItems: [0, 1, 2, 3]
+    .filter((pi) => COUPLETS[pi]?.couplets?.length)
+    .map((pi, idx) => {
+      const c = COUPLETS[pi].couplets[0]
+      return {
+        id: String(idx + 1),
+        prompt: c.lines.join('  /  '),
+        promptSub: COUPLETS[pi].titleEn,
+        modelFa: c.idiomaticUr,
+        modelEn: c.idiomaticEn,
+        placeholder: 'Write the English or Urdu meaning of this couplet...',
+        rtl: false,
+      }
+    }),
 }
 
 export const EXTRA_MOCK_EXAMS: ExtraMockExam[] = [

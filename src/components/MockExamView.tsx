@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { createPortal } from 'react-dom'
 import {
   CheckCircle2,
   XCircle,
@@ -109,11 +110,16 @@ export function MockExamView({ lang, progress, onToggleMockSection }: Props) {
 
   useEffect(() => {
     if (!zoomSrc) return
+    const prevOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setZoomSrc(null)
     }
     window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
+    return () => {
+      document.body.style.overflow = prevOverflow
+      window.removeEventListener('keydown', onKey)
+    }
   }, [zoomSrc])
 
   useEffect(() => {
@@ -842,33 +848,35 @@ export function MockExamView({ lang, progress, onToggleMockSection }: Props) {
       )}
 
       {/* Zoom Modal for Mock Exam Pictures */}
-      {zoomSrc && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-label={zoomSrc.title}
-          className="animate-fade-in fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-xs"
-          onClick={() => setZoomSrc(null)}
-        >
+      {zoomSrc &&
+        createPortal(
           <div
-            className="animate-modal-in relative max-h-[90vh] w-full max-w-4xl overflow-auto rounded-2xl bg-white p-3 shadow-xl"
-            onClick={(e) => e.stopPropagation()}
+            role="dialog"
+            aria-modal="true"
+            aria-label={zoomSrc.title}
+            className="animate-fade-in fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-xs"
+            onClick={() => setZoomSrc(null)}
           >
-            <div className="mb-2 flex items-center justify-between gap-2 px-1">
-              <p className="text-sm font-bold text-stone-900">{zoomSrc.title}</p>
-              <button
-                type="button"
-                onClick={() => setZoomSrc(null)}
-                className="rounded-lg p-1.5 text-stone-600 hover:bg-stone-100"
-                aria-label="Close zoom"
-              >
-                <X className="h-5 w-5" />
-              </button>
+            <div
+              className="animate-modal-in relative max-h-[90vh] w-full max-w-4xl overflow-auto rounded-2xl bg-white p-3 shadow-xl"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="mb-2 flex items-center justify-between gap-2 px-1">
+                <p className="text-sm font-bold text-stone-900">{zoomSrc.title}</p>
+                <button
+                  type="button"
+                  onClick={() => setZoomSrc(null)}
+                  className="rounded-lg p-1.5 text-stone-600 hover:bg-stone-100"
+                  aria-label="Close zoom"
+                >
+                  <X className="h-5 w-5" />
+                </button>
+              </div>
+              <img src={zoomSrc.src} alt={zoomSrc.title} className="mx-auto w-full rounded-xl object-contain" />
             </div>
-            <img src={zoomSrc.src} alt={zoomSrc.title} className="mx-auto w-full rounded-xl object-contain" />
-          </div>
-        </div>
-      )}
+          </div>,
+          document.body
+        )}
     </div>
   )
 }
